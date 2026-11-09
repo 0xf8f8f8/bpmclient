@@ -1,0 +1,413 @@
+[gd_scene format=3 uid="uid://nkri74mljldr"]
+
+[ext_resource type="Shader" uid="uid://dpm77u3waiilr" path="res://client/fx/new_shader.gdshader" id="1_jtfa2"]
+[ext_resource type="Texture2D" uid="uid://b0vgn772xx7at" path="res://client/images/Wordmark.svg" id="2_088u7"]
+[ext_resource type="Texture2D" uid="uid://dm56k11wru53a" path="res://client/icons/stats_outline.png" id="3_hcab7"]
+[ext_resource type="StyleBox" uid="uid://dvuss35dfhu4o" path="res://client/styles/topPanel/buttonStyle.tres" id="3_ncuai"]
+[ext_resource type="Texture2D" uid="uid://dgx64y2lvsgli" path="res://client/icons/playerPrevSong.svg" id="4_kfdso"]
+[ext_resource type="Texture2D" uid="uid://bmxc13ydw2m31" path="res://client/icons/messages_outline.png" id="4_n2t3g"]
+[ext_resource type="Texture2D" uid="uid://bra1o5pffcp46" path="res://client/icons/friends_outline.png" id="5_1x4qq"]
+[ext_resource type="Texture2D" uid="uid://bdn5c8xqigevh" path="res://client/icons/playerPlaySong.svg" id="5_37wir"]
+[ext_resource type="Texture2D" uid="uid://vhwxys6ccif5" path="res://client/icons/playerNextSong.svg" id="6_4nse3"]
+[ext_resource type="Texture2D" uid="uid://bi0y3djxfvrld" path="res://client/icons/announcements_outline.png" id="6_nvfro"]
+[ext_resource type="Texture2D" uid="uid://hcclhth1ve8w" path="res://client/icons/settings_outline.png" id="7_ncuai"]
+[ext_resource type="Texture2D" uid="uid://odj1csp3jg6k" path="res://fallback/placeholder/TestPFP.png" id="8_hcab7"]
+[ext_resource type="Script" uid="uid://bnqra018rah5n" path="res://client/UIComponents/uiHoverButton.gd" id="8_sspej"]
+[ext_resource type="Texture2D" uid="uid://i4iir5igb2uc" path="res://client/icons/windowControlsMinimize.svg" id="13_4nse3"]
+[ext_resource type="Texture2D" uid="uid://ruxtxynn5km0" path="res://client/icons/windowControlMaximize.svg" id="14_nnx3l"]
+[ext_resource type="Texture2D" uid="uid://dr51nrtmygcwc" path="res://client/icons/windowControlsClose.svg" id="15_sspej"]
+[ext_resource type="Script" uid="uid://be2guvi3iybas" path="res://client/scenes/topPanel.gd" id="16_nnx3l"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6pcne"]
+shader = ExtResource("1_jtfa2")
+shader_parameter/blur_radius = 20.0
+shader_parameter/quality = 14
+shader_parameter/direction = 0
+shader_parameter/gradient_start = 0.0
+shader_parameter/gradient_end = 1.0
+shader_parameter/invert_gradient = true
+shader_parameter/tint_color = Color(0.05882353, 0.05882353, 0.05882353, 0)
+shader_parameter/tint_gradient_boost = 0.6850000325375
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ekxll"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_nnx3l"]
+color = Color(1, 1, 1, 0.33100003)
+vertical = true
+
+[node name="TopPanel" type="Panel" unique_id=1017119719]
+material = SubResource("ShaderMaterial_6pcne")
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 114.0
+grow_horizontal = 2
+script = ExtResource("16_nnx3l")
+metadata/_edit_horizontal_guides_ = [16.0]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=510423050]
+layout_mode = 1
+offset_left = 24.0
+offset_top = 16.0
+offset_right = 89.799995
+offset_bottom = 44.0
+texture = ExtResource("2_088u7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=555136830]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -426.0
+offset_top = 16.0
+offset_right = -23.0
+offset_bottom = 44.0
+grow_horizontal = 0
+alignment = 2
+
+[node name="Panel" type="Panel" parent="HBoxContainer" unique_id=150706730]
+custom_minimum_size = Vector2(85, 0)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("3_ncuai")
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/Panel" unique_id=1200841037]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Panel/MarginContainer" unique_id=981584747]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=1725270006]
+custom_minimum_size = Vector2(12, 12)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("4_kfdso")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TextureButton2" type="TextureButton" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=1944433463]
+custom_minimum_size = Vector2(12, 12)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("5_37wir")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TextureButton3" type="TextureButton" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=2081969323]
+custom_minimum_size = Vector2(12, 12)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("6_4nse3")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Button" type="Button" parent="HBoxContainer" unique_id=1045247861]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = ExtResource("3_ncuai")
+theme_override_styles/pressed = ExtResource("3_ncuai")
+theme_override_styles/hover = ExtResource("3_ncuai")
+theme_override_styles/disabled = ExtResource("3_ncuai")
+theme_override_styles/focus = ExtResource("3_ncuai")
+script = ExtResource("8_sspej")
+mult = 0.8
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Button" unique_id=1381898297]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_hcab7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button6" type="Button" parent="HBoxContainer" unique_id=81108453]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = ExtResource("3_ncuai")
+theme_override_styles/pressed = ExtResource("3_ncuai")
+theme_override_styles/hover = ExtResource("3_ncuai")
+theme_override_styles/disabled = ExtResource("3_ncuai")
+theme_override_styles/focus = ExtResource("3_ncuai")
+script = ExtResource("8_sspej")
+mult = 0.8
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Button6" unique_id=537756539]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_n2t3g")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button2" type="Button" parent="HBoxContainer" unique_id=2017780442]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = ExtResource("3_ncuai")
+theme_override_styles/pressed = ExtResource("3_ncuai")
+theme_override_styles/hover = ExtResource("3_ncuai")
+theme_override_styles/disabled = ExtResource("3_ncuai")
+theme_override_styles/focus = ExtResource("3_ncuai")
+script = ExtResource("8_sspej")
+mult = 0.8
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Button2" unique_id=378035591]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_1x4qq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button3" type="Button" parent="HBoxContainer" unique_id=1066921763]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = ExtResource("3_ncuai")
+theme_override_styles/pressed = ExtResource("3_ncuai")
+theme_override_styles/hover = ExtResource("3_ncuai")
+theme_override_styles/disabled = ExtResource("3_ncuai")
+theme_override_styles/focus = ExtResource("3_ncuai")
+script = ExtResource("8_sspej")
+mult = 0.8
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Button3" unique_id=489729958]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_nvfro")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button4" type="Button" parent="HBoxContainer" unique_id=1924226611]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = ExtResource("3_ncuai")
+theme_override_styles/pressed = ExtResource("3_ncuai")
+theme_override_styles/hover = ExtResource("3_ncuai")
+theme_override_styles/disabled = ExtResource("3_ncuai")
+theme_override_styles/focus = ExtResource("3_ncuai")
+script = ExtResource("8_sspej")
+mult = 0.8
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Button4" unique_id=297978890]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_ncuai")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button5" type="Button" parent="HBoxContainer" unique_id=369376564]
+clip_children = 1
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_ekxll")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ekxll")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ekxll")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_ekxll")
+theme_override_styles/focus = SubResource("StyleBoxFlat_ekxll")
+script = ExtResource("8_sspej")
+mult = 0.8
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Button5" unique_id=1965916711]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_hcab7")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="VSeparator" type="VSeparator" parent="HBoxContainer" unique_id=216673142]
+layout_mode = 2
+theme_override_constants/separation = 26
+theme_override_styles/separator = SubResource("StyleBoxLine_nnx3l")
+
+[node name="minimize" type="Button" parent="HBoxContainer" unique_id=705793570]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = ExtResource("3_ncuai")
+theme_override_styles/pressed = ExtResource("3_ncuai")
+theme_override_styles/hover = ExtResource("3_ncuai")
+theme_override_styles/disabled = ExtResource("3_ncuai")
+theme_override_styles/focus = ExtResource("3_ncuai")
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/minimize" unique_id=1708912596]
+custom_minimum_size = Vector2(12, 12)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("13_4nse3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="maximize" type="Button" parent="HBoxContainer" unique_id=305779165]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = ExtResource("3_ncuai")
+theme_override_styles/pressed = ExtResource("3_ncuai")
+theme_override_styles/hover = ExtResource("3_ncuai")
+theme_override_styles/disabled = ExtResource("3_ncuai")
+theme_override_styles/focus = ExtResource("3_ncuai")
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/maximize" unique_id=1309509087]
+custom_minimum_size = Vector2(12, 12)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("14_nnx3l")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="close" type="Button" parent="HBoxContainer" unique_id=1761540295]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = ExtResource("3_ncuai")
+theme_override_styles/pressed = ExtResource("3_ncuai")
+theme_override_styles/hover = ExtResource("3_ncuai")
+theme_override_styles/disabled = ExtResource("3_ncuai")
+theme_override_styles/focus = ExtResource("3_ncuai")
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/close" unique_id=1509760231]
+custom_minimum_size = Vector2(12, 12)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("15_sspej")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="drag" type="Button" parent="." unique_id=777707197]
+modulate = Color(1, 1, 1, 0)
+top_level = true
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 124.0
+offset_right = -455.0
+offset_bottom = 63.0
+grow_horizontal = 2
+focus_mode = 0

@@ -1,0 +1,495 @@
+[gd_scene format=3 uid="uid://c18upw2630y3"]
+
+[ext_resource type="Script" uid="uid://dbeptmfqkxp0l" path="res://client/scenes/MainThread.gd" id="1_103ea"]
+[ext_resource type="PackedScene" uid="uid://nkri74mljldr" path="res://client/scenes/topPanel.tscn" id="1_iwpey"]
+[ext_resource type="Texture2D" uid="uid://c6xnwvcoslayb" path="res://fallback/placeholder/test.png" id="2_61od6"]
+[ext_resource type="PackedScene" uid="uid://p687ecwq04rq" path="res://client/scenes/MainMenu.tscn" id="3_61od6"]
+[ext_resource type="FontFile" uid="uid://b64yiyvqoxqap" path="res://client/fonts/SpaceGrotesk-Light.ttf" id="3_gc70m"]
+[ext_resource type="Texture2D" uid="uid://jqqf68jftwje" path="res://client/images/ui/diffPanel.svg" id="4_bla5p"]
+[ext_resource type="PackedScene" uid="uid://uw6452x331ss" path="res://client/scenes/intro.tscn" id="5_6mfv6"]
+[ext_resource type="Texture2D" uid="uid://dnmq38s440x5l" path="res://client/icons/diffIcon.svg" id="5_msseh"]
+[ext_resource type="Script" uid="uid://tolmcm2teent" path="res://client/scenes/spectrum.gd" id="8_msseh"]
+[ext_resource type="Shader" uid="uid://cjp4ruqk3dmec" path="res://client/fx/Blur.gdshader" id="10_67eh8"]
+[ext_resource type="PackedScene" uid="uid://bl34p03pc4qll" path="res://client/scenes/SongSelector.tscn" id="10_msseh"]
+[ext_resource type="Script" uid="uid://3hti4eo0qavd" path="res://client/scenes/volumeMeter.gd" id="10_ni2ja"]
+[ext_resource type="Shader" uid="uid://cvwif1xmqm3ja" path="res://client/fx/radialProgress.gdshader" id="10_ttq7q"]
+[ext_resource type="FontFile" uid="uid://1l8kcdcaejr0" path="res://client/fonts/SpaceGrotesk-Medium.ttf" id="13_ak2sk"]
+[ext_resource type="Texture2D" uid="uid://bmji65k0nkwtt" path="res://client/icons/volumeMuted.svg" id="14_ak2sk"]
+[ext_resource type="PackedScene" uid="uid://b2vrb7w1hjtuj" path="res://client/scenes/gameScene.tscn" id="16_7djww"]
+[ext_resource type="FontFile" uid="uid://c8fcwkdpto54a" path="res://client/fonts/SpaceGrotesk-Bold.ttf" id="17_kwj5u"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kcpiw"]
+skew = Vector2(0.3, 0)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_61od6"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="LabelSettings" id="LabelSettings_u0gvi"]
+font = ExtResource("3_gc70m")
+font_size = 24
+
+[sub_resource type="LabelSettings" id="LabelSettings_gj6a7"]
+font = ExtResource("3_gc70m")
+font_size = 24
+font_color = Color(1, 1, 1, 0.57254905)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_u0gvi"]
+texture = ExtResource("4_bla5p")
+
+[sub_resource type="LabelSettings" id="LabelSettings_y5aw5"]
+font = ExtResource("3_gc70m")
+font_size = 22
+
+[sub_resource type="Shader" id="Shader_61od6"]
+code = "shader_type canvas_item;
+uniform sampler2D screen_texture : hint_screen_texture, repeat_disable, filter_linear;
+uniform float blur_radius : hint_range(0.0, 48.0) = 20.0;
+uniform int quality : hint_range(4, 32) = 14;
+uniform int direction : hint_range(0, 1) = 0;
+uniform float gradient_start : hint_range(0.0, 1.0) = 0.0;
+uniform float gradient_end : hint_range(0.0, 1.0) = 0.6;
+uniform bool invert_gradient = true; 
+uniform vec4 tint_color : source_color = vec4(1.0, 1.0, 1.0, 0.12);
+uniform float tint_gradient_boost : hint_range(0.0, 1.0) = 0.25; 
+float dither(vec2 uv) {
+    return (fract(sin(dot(uv, vec2(12.9898, 7.233))) * 43758.5453) - 0.5) * (1.0 / 255.0);
+}
+void fragment() {
+    float gradient_pos = (direction == 0) ? UV.y : UV.x;
+    float t = smoothstep(gradient_start, gradient_end, gradient_pos);
+    if (invert_gradient) {
+        t = 1.0 - t;
+    }
+    float radius = t * blur_radius;
+    vec2 pixel_size = SCREEN_PIXEL_SIZE;
+
+    vec4 color = texture(screen_texture, SCREEN_UV);
+    float total_weight = 1.0;
+    for (int i = 0; i < quality; i++) {
+        float angle = (float(i) / float(quality)) * TAU + dither(UV) * TAU;
+        vec2 dir = vec2(cos(angle), sin(angle));
+        vec2 offset_full = dir * radius * pixel_size;
+        vec2 offset_half = dir * radius * 0.5 * pixel_size;
+        color += texture(screen_texture, SCREEN_UV + offset_full);
+        color += texture(screen_texture, SCREEN_UV + offset_half);
+        total_weight += 2.0;
+    }
+    color /= total_weight;
+    float tint_amount = tint_color.a + t * tint_gradient_boost;
+    color.rgb = mix(color.rgb, tint_color.rgb, clamp(tint_amount, 0.0, 1.0));
+    COLOR = color;
+}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6mfv6"]
+shader = SubResource("Shader_61od6")
+shader_parameter/blur_radius = 12.00000057
+shader_parameter/quality = 32
+shader_parameter/direction = 0
+shader_parameter/gradient_start = 0.0
+shader_parameter/gradient_end = 0.7230000343425
+shader_parameter/invert_gradient = false
+shader_parameter/tint_color = Color(0.023529412, 0.023529412, 0.023529412, 0)
+shader_parameter/tint_gradient_boost = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_67eh8"]
+shader = ExtResource("10_67eh8")
+shader_parameter/blur_amount = 4.000000285
+shader_parameter/mix_amount = 0.50800002413
+shader_parameter/color_over = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n516o"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 512
+corner_radius_top_right = 512
+corner_radius_bottom_right = 512
+corner_radius_bottom_left = 512
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y5he6"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 18
+border_width_top = 18
+border_width_right = 18
+border_width_bottom = 18
+border_color = Color(1, 1, 1, 0.07450981)
+corner_radius_top_left = 512
+corner_radius_top_right = 512
+corner_radius_bottom_right = 512
+corner_radius_bottom_left = 512
+corner_detail = 20
+shadow_color = Color(0, 0, 0, 0.09803922)
+shadow_size = 33
+shadow_offset = Vector2(0, 0.68)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ak2sk"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 35
+border_width_top = 35
+border_width_right = 35
+border_width_bottom = 35
+border_color = Color(0.38857287, 1, 0.106126174, 0.15)
+border_blend = true
+corner_radius_top_left = 512
+corner_radius_top_right = 512
+corner_radius_bottom_right = 512
+corner_radius_bottom_left = 512
+corner_detail = 20
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_msseh"]
+shader = ExtResource("10_ttq7q")
+shader_parameter/base_color = Color(0.38857287, 1, 0.106126174, 1)
+shader_parameter/outer_bound = 0.499999988824
+shader_parameter/inner_bound = 0.40000000596046
+shader_parameter/fill_direction = 1.0
+shader_parameter/progress = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_kcpiw"]
+font = ExtResource("13_ak2sk")
+font_size = 40
+font_color = Color(0.3882353, 1, 0.105882354, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_7djww"]
+font = ExtResource("13_ak2sk")
+font_size = 14
+font_color = Color(1, 1, 1, 0.58431375)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_y5he6"]
+shader = ExtResource("10_67eh8")
+shader_parameter/blur_amount = 3.5410002631974997
+shader_parameter/mix_amount = 0.3600000171
+shader_parameter/color_over = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ter4n"]
+bg_color = Color(0, 0, 0, 0.781)
+skew = Vector2(0.2, 0)
+
+[sub_resource type="LabelSettings" id="LabelSettings_y5he6"]
+font = ExtResource("17_kwj5u")
+font_size = 50
+
+[node name="Control" type="Control" unique_id=292285393]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_103ea")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=559708674]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.023529412, 0.023529412, 0.023529412, 1)
+
+[node name="bg" type="Panel" parent="." unique_id=1087302559]
+clip_children = 1
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 224.0
+offset_right = 1490.0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_kcpiw")
+
+[node name="bg" type="TextureRect" parent="bg" unique_id=1763809204]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("ViewportTexture_61od6")
+expand_mode = 1
+stretch_mode = 6
+metadata/_edit_lock_ = true
+
+[node name="SongInformation" type="HBoxContainer" parent="bg" unique_id=143258376]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 0.652
+anchor_bottom = 1.0
+offset_left = 341.0
+offset_top = -92.0
+offset_right = 116.33435
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(1.305, 1.305)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="bg/SongInformation" unique_id=1287124852]
+use_parent_material = true
+layout_mode = 2
+theme_override_constants/separation = -2
+
+[node name="SongTitle" type="Label" parent="bg/SongInformation/VBoxContainer" unique_id=1276002502]
+use_parent_material = true
+layout_mode = 2
+text = "song_title"
+label_settings = SubResource("LabelSettings_u0gvi")
+vertical_alignment = 2
+
+[node name="songArtist" type="Label" parent="bg/SongInformation/VBoxContainer" unique_id=455907653]
+use_parent_material = true
+layout_mode = 2
+text = "song_artist"
+label_settings = SubResource("LabelSettings_gj6a7")
+vertical_alignment = 2
+
+[node name="DifficultViewer" type="Panel" parent="bg/SongInformation" unique_id=283250961]
+self_modulate = Color(0.047058824, 0.74509805, 1, 1)
+use_parent_material = true
+custom_minimum_size = Vector2(100.555, 32)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxTexture_u0gvi")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="bg/SongInformation/DifficultViewer" unique_id=1460200502]
+use_parent_material = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="bg/SongInformation/DifficultViewer/HBoxContainer" unique_id=1519388813]
+use_parent_material = true
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+texture = ExtResource("5_msseh")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="bg/SongInformation/DifficultViewer/HBoxContainer" unique_id=1235676259]
+use_parent_material = true
+custom_minimum_size = Vector2(53, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "1"
+label_settings = SubResource("LabelSettings_y5aw5")
+vertical_alignment = 1
+
+[node name="Main" parent="." unique_id=1787703977 instance=ExtResource("3_61od6")]
+layout_mode = 1
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=926054749]
+own_world_3d = true
+size = Vector2i(1336, 768)
+
+[node name="bg2" type="TextureRect" parent="SubViewport" unique_id=1409710203]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_61od6")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="spectrum" type="Control" parent="SubViewport" unique_id=671320141]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("8_msseh")
+
+[node name="BottomBlur" type="Panel" parent="SubViewport" unique_id=776410214]
+material = SubResource("ShaderMaterial_6mfv6")
+custom_minimum_size = Vector2(0, 500)
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -19.0
+offset_bottom = 227.53998
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2005923675]
+
+[node name="intro" parent="CanvasLayer" unique_id=1541058169 instance=ExtResource("5_6mfv6")]
+visible = false
+z_index = 4
+
+[node name="SongSelector" parent="." unique_id=252064067 instance=ExtResource("10_msseh")]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=522968839]
+bus = &"music"
+
+[node name="fx" type="AudioStreamPlayer" parent="." unique_id=404169538]
+bus = &"fx"
+
+[node name="VolumeMeter" type="CanvasLayer" parent="." unique_id=1054772730]
+script = ExtResource("10_ni2ja")
+
+[node name="Volume" type="Control" parent="VolumeMeter" unique_id=2143844173]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -214.0
+offset_top = -214.0
+offset_right = -32.0
+offset_bottom = -32.0
+grow_horizontal = 0
+grow_vertical = 0
+offset_transform_enabled = true
+
+[node name="Bg" type="Panel" parent="VolumeMeter/Volume" unique_id=204605069]
+material = SubResource("ShaderMaterial_67eh8")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_n516o")
+
+[node name="ProgressForeground" type="Panel" parent="VolumeMeter/Volume" unique_id=1814882562]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_y5he6")
+
+[node name="SpecificGlow" type="Panel" parent="VolumeMeter/Volume" unique_id=1801954059]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ak2sk")
+
+[node name="Progress" type="Panel" parent="VolumeMeter/Volume" unique_id=827454380]
+material = SubResource("ShaderMaterial_msseh")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_y5he6")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VolumeMeter/Volume" unique_id=1840534172]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = -5
+
+[node name="VolumeLevel" type="Label" parent="VolumeMeter/Volume/VBoxContainer" unique_id=1025702776]
+layout_mode = 2
+text = "100%"
+label_settings = SubResource("LabelSettings_kcpiw")
+horizontal_alignment = 1
+
+[node name="volumeBus" type="Label" parent="VolumeMeter/Volume/VBoxContainer" unique_id=1493393284]
+layout_mode = 2
+text = "Volume"
+label_settings = SubResource("LabelSettings_7djww")
+horizontal_alignment = 1
+
+[node name="Timer" type="Timer" parent="VolumeMeter/Volume" unique_id=563673245]
+wait_time = 1.5
+
+[node name="VolumeMutedIcon" type="TextureRect" parent="VolumeMeter/Volume" unique_id=1430692115]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -29.0
+offset_top = -30.0
+offset_right = 29.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("14_ak2sk")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TopPanel" parent="." unique_id=1017119719 instance=ExtResource("1_iwpey")]
+z_index = 15
+layout_mode = 1
+offset_bottom = 121.0
+
+[node name="Game" parent="." unique_id=243282625 instance=ExtResource("16_7djww")]
+visible = false
+z_index = 440
+layout_mode = 1
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=123294333]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=518428857]
+material = SubResource("ShaderMaterial_y5he6")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer2" unique_id=734329775]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Control" type="Control" parent="CanvasLayer2/MarginContainer" unique_id=983076436]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="CanvasLayer2/MarginContainer/Control" unique_id=1999215559]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -627.0
+offset_right = 333.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ter4n")
+
+[node name="Label" type="Label" parent="CanvasLayer2/MarginContainer/Control/Panel" unique_id=618846356]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.075
+anchor_right = 0.075
+offset_left = 24.0
+offset_top = 40.0
+offset_right = 124.0
+offset_bottom = 108.0
+text = "设置"
+label_settings = SubResource("LabelSettings_y5he6")

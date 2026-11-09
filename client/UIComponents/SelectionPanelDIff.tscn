@@ -1,0 +1,204 @@
+[gd_scene format=3 uid="uid://4vo2spxasv0u"]
+
+[ext_resource type="Script" uid="uid://mxbsdfhar3sc" path="res://client/UIComponents/selectionCfg.gd" id="1_j6e34"]
+[ext_resource type="Texture2D" uid="uid://c6xnwvcoslayb" path="res://fallback/placeholder/test.png" id="2_3erpe"]
+[ext_resource type="FontFile" uid="uid://b64yiyvqoxqap" path="res://client/fonts/SpaceGrotesk-Light.ttf" id="3_g64hc"]
+[ext_resource type="Texture2D" uid="uid://dnmq38s440x5l" path="res://client/icons/diffIcon.svg" id="4_vm0tt"]
+[ext_resource type="Texture2D" uid="uid://bwwutfqgjam1k" path="res://client/icons/mapeditor.svg" id="6_awprc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kcpiw"]
+skew = Vector2(0.3, 0)
+
+[sub_resource type="Gradient" id="Gradient_udbmo"]
+offsets = PackedFloat32Array(0.01754386, 1)
+colors = PackedColorArray(0.3882353, 1, 0.105882354, 0, 0.3882353, 1, 0.105882354, 0.24705882)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_udbmo"]
+gradient = SubResource("Gradient_udbmo")
+
+[sub_resource type="LabelSettings" id="LabelSettings_u0gvi"]
+font = ExtResource("3_g64hc")
+font_size = 28
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y5he6"]
+bg_color = Color(0.3882353, 1, 0.105882354, 1)
+skew = Vector2(0.29, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ter4n"]
+bg_color = Color(0.71994406, 0.26262745, 0.57789433, 1)
+skew = Vector2(0.3, 0)
+
+[sub_resource type="LabelSettings" id="LabelSettings_kcpiw"]
+font = ExtResource("3_g64hc")
+font_size = 26
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rwjh8"]
+bg_color = Color(0, 0.39322054, 0.89862376, 1)
+skew = Vector2(0.3, 0)
+
+[node name="SelectionPanelDiff" type="Panel" unique_id=1158168949]
+clip_children = 1
+custom_minimum_size = Vector2(0, 64)
+offset_right = 602.439
+offset_bottom = 64.0
+offset_transform_enabled = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_kcpiw")
+script = ExtResource("1_j6e34")
+
+[node name="bg" type="TextureRect" parent="." unique_id=1388393844]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -45.0
+offset_right = 45.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_3erpe")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1355052207]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -53.0
+offset_right = 53.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6627451)
+
+[node name="fade" type="TextureRect" parent="." unique_id=178332352]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -46.0
+offset_right = 46.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_udbmo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1380521339]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 12
+
+[node name="titleDiff" type="Label" parent="MarginContainer" unique_id=1410476654]
+layout_mode = 2
+size_flags_vertical = 6
+text = "EZ"
+label_settings = SubResource("LabelSettings_u0gvi")
+horizontal_alignment = 2
+vertical_alignment = 2
+text_overrun_behavior = 5
+
+[node name="fadePanel" type="Panel" parent="." unique_id=1318304935]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -9.0
+offset_top = -93.0
+offset_right = 31.0
+offset_bottom = 93.0
+grow_horizontal = 0
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(10, 0)
+theme_override_styles/panel = SubResource("StyleBoxFlat_y5he6")
+
+[node name="DiffPanel" type="Panel" parent="." unique_id=1158898073]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 101.0
+offset_top = -32.0
+offset_right = 232.0
+offset_bottom = 32.0
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-171, 0)
+theme_override_styles/panel = SubResource("StyleBoxFlat_ter4n")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="DiffPanel" unique_id=1833635130]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 9
+
+[node name="TextureRect" type="TextureRect" parent="DiffPanel/HBoxContainer" unique_id=2127938043]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_vm0tt")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DiffPanel/HBoxContainer" unique_id=42172820]
+layout_mode = 2
+text = "20.0"
+label_settings = SubResource("LabelSettings_kcpiw")
+
+[node name="ModePanel" type="Panel" parent="." unique_id=1269542814]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -32.0
+offset_right = 101.0
+offset_bottom = 32.0
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-70, 0)
+theme_override_styles/panel = SubResource("StyleBoxFlat_rwjh8")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ModePanel" unique_id=101322480]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 9
+
+[node name="TextureRect" type="TextureRect" parent="ModePanel/HBoxContainer" unique_id=2074657214]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_awprc")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="ModePanel/HBoxContainer" unique_id=2120366339]
+layout_mode = 2
+text = "4K"
+label_settings = SubResource("LabelSettings_kcpiw")

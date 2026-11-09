@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://cqy8b5sgctmm3"]
+
+[ext_resource type="Texture2D" uid="uid://bhx8g0m20qx7t" path="res://client/images/ui/sectionSelected.png" id="1_lsud0"]
+
+[resource]
+texture = ExtResource("1_lsud0")
+texture_margin_left = 24.0
+texture_margin_right = 24.0
+expand_margin_left = 28.0
+expand_margin_right = 28.0

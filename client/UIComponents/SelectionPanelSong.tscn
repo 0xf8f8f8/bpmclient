@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://dsht77d6jh1bl"]
+
+[ext_resource type="Script" uid="uid://mxbsdfhar3sc" path="res://client/UIComponents/selectionCfg.gd" id="1_p6afq"]
+[ext_resource type="Texture2D" uid="uid://c6xnwvcoslayb" path="res://fallback/placeholder/test.png" id="2_veyeh"]
+[ext_resource type="FontFile" uid="uid://b64yiyvqoxqap" path="res://client/fonts/SpaceGrotesk-Light.ttf" id="3_r58ug"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kcpiw"]
+skew = Vector2(0.3, 0)
+
+[sub_resource type="Gradient" id="Gradient_udbmo"]
+offsets = PackedFloat32Array(0.01754386, 1)
+colors = PackedColorArray(0.3882353, 1, 0.105882354, 0, 0.3882353, 1, 0.105882354, 0.24705882)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_udbmo"]
+gradient = SubResource("Gradient_udbmo")
+
+[sub_resource type="LabelSettings" id="LabelSettings_u0gvi"]
+font = ExtResource("3_r58ug")
+font_size = 25
+
+[sub_resource type="LabelSettings" id="LabelSettings_pvs2p"]
+font = ExtResource("3_r58ug")
+font_size = 25
+font_color = Color(1, 1, 1, 0.5764706)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y5he6"]
+bg_color = Color(0.3882353, 1, 0.105882354, 1)
+skew = Vector2(0.29, 0)
+
+[node name="SelectionPanelSong" type="Panel" unique_id=1158168949]
+clip_children = 1
+custom_minimum_size = Vector2(0, 120)
+offset_right = 602.439
+offset_bottom = 130.0
+offset_transform_enabled = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_kcpiw")
+script = ExtResource("1_p6afq")
+
+[node name="bg" type="TextureRect" parent="." unique_id=1388393844]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -45.0
+offset_right = 45.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_veyeh")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1355052207]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -53.0
+offset_right = 53.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6627451)
+
+[node name="fade" type="TextureRect" parent="." unique_id=178332352]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -46.0
+offset_right = 46.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_udbmo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1380521339]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 12
+
+[node name="values" type="VBoxContainer" parent="MarginContainer" unique_id=1384637702]
+layout_mode = 2
+theme_override_constants/separation = -33
+alignment = 2
+
+[node name="titleSong" type="Label" parent="MarginContainer/values" unique_id=1410476654]
+layout_mode = 2
+size_flags_vertical = 6
+text = "To See the Next Part of the Dream"
+label_settings = SubResource("LabelSettings_u0gvi")
+horizontal_alignment = 2
+vertical_alignment = 2
+text_overrun_behavior = 5
+
+[node name="artistSong" type="Label" parent="MarginContainer/values" unique_id=1299775345]
+layout_mode = 2
+size_flags_vertical = 6
+text = "Frums"
+label_settings = SubResource("LabelSettings_pvs2p")
+horizontal_alignment = 2
+
+[node name="fadePanel" type="Panel" parent="." unique_id=1318304935]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -9.0
+offset_top = -93.0
+offset_right = 31.0
+offset_bottom = 93.0
+grow_horizontal = 0
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(10, 0)
+theme_override_styles/panel = SubResource("StyleBoxFlat_y5he6")

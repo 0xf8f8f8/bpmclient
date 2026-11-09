@@ -1,0 +1,185 @@
+[gd_scene format=3 uid="uid://p687ecwq04rq"]
+
+[ext_resource type="Script" uid="uid://cjtpoinnqr18w" path="res://client/scenes/MainMenu.gd" id="1_lrpbp"]
+[ext_resource type="Texture2D" uid="uid://ydujptxdxygc" path="res://client/icons/singleplayer.svg" id="2_lrpbp"]
+[ext_resource type="FontFile" uid="uid://cykramupxdj3r" path="res://client/fonts/WenYuanRoundedSC-Regular.otf" id="3_cx671"]
+[ext_resource type="Texture2D" uid="uid://bejuxpwim4jky" path="res://client/icons/multiplayer.svg" id="4_u6fkc"]
+[ext_resource type="Texture2D" uid="uid://bwwutfqgjam1k" path="res://client/icons/mapeditor.svg" id="5_cx671"]
+[ext_resource type="Texture2D" uid="uid://cv74aqwndom2w" path="res://client/icons/announcemets.svg" id="6_2n514"]
+[ext_resource type="Texture2D" uid="uid://d61xqvmbhehv" path="res://client/icons/settings.svg" id="7_jqasv"]
+[ext_resource type="Texture2D" uid="uid://b03w5tkk41mvo" path="res://client/icons/exit.svg" id="8_mxens"]
+
+[sub_resource type="Gradient" id="Gradient_mkm0g"]
+offsets = PackedFloat32Array(0.021929825, 1)
+colors = PackedColorArray(0.023529412, 0.023529412, 0.023529412, 1, 0.023529412, 0.023529412, 0.023529412, 0.4627451)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_3l2s6"]
+gradient = SubResource("Gradient_mkm0g")
+fill_from = Vector2(0.20940171, 0.08974359)
+fill_to = Vector2(0.64102566, 0.13247864)
+
+[sub_resource type="FontVariation" id="FontVariation_cx671"]
+base_font = ExtResource("3_cx671")
+
+[sub_resource type="LabelSettings" id="LabelSettings_u0gvi"]
+font = SubResource("FontVariation_cx671")
+font_size = 26
+
+[node name="Main" type="Control" unique_id=1787703977]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lrpbp")
+metadata/_edit_horizontal_guides_ = [29.0, 620.0, 56.0]
+metadata/_edit_vertical_guides_ = [25.0, 1123.0]
+
+[node name="bg2" type="TextureRect" parent="." unique_id=963656775]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_3l2s6")
+metadata/_edit_lock_ = true
+
+[node name="LeftPanel" type="Control" parent="." unique_id=100668000]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 313.0
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="LeftPanel" unique_id=729752207]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="menuoptons" type="VBoxContainer" parent="LeftPanel/MarginContainer" unique_id=1756238128]
+layout_mode = 2
+theme_override_constants/separation = 1
+alignment = 2
+
+[node name="singleplayer" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=1231054780]
+modulate = Color(0.3882353, 1, 0.105882354, 1)
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="TextureRect" type="TextureRect" parent="LeftPanel/MarginContainer/menuoptons/singleplayer" unique_id=667544922]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_lrpbp")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/singleplayer" unique_id=87835810]
+layout_mode = 2
+text = "单人游戏"
+label_settings = SubResource("LabelSettings_u0gvi")
+
+[node name="multiplayer" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=274804059]
+modulate = Color(1, 1, 1, 0.36862746)
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="TextureRect" type="TextureRect" parent="LeftPanel/MarginContainer/menuoptons/multiplayer" unique_id=1723091399]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_u6fkc")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/multiplayer" unique_id=2110392711]
+layout_mode = 2
+text = "多人游戏"
+label_settings = SubResource("LabelSettings_u0gvi")
+
+[node name="edit" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=313351851]
+modulate = Color(1, 1, 1, 0.36862746)
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="TextureRect" type="TextureRect" parent="LeftPanel/MarginContainer/menuoptons/edit" unique_id=2045785305]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_cx671")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/edit" unique_id=775636702]
+layout_mode = 2
+text = "编辑"
+label_settings = SubResource("LabelSettings_u0gvi")
+
+[node name="announcements" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=1620114397]
+modulate = Color(1, 1, 1, 0.36862746)
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="TextureRect" type="TextureRect" parent="LeftPanel/MarginContainer/menuoptons/announcements" unique_id=1599400427]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_2n514")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/announcements" unique_id=895241183]
+layout_mode = 2
+text = "新闻"
+label_settings = SubResource("LabelSettings_u0gvi")
+
+[node name="settings" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=700729183]
+modulate = Color(1, 1, 1, 0.36862746)
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="TextureRect" type="TextureRect" parent="LeftPanel/MarginContainer/menuoptons/settings" unique_id=1141058582]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_jqasv")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/settings" unique_id=570254203]
+layout_mode = 2
+text = "设置"
+label_settings = SubResource("LabelSettings_u0gvi")
+
+[node name="exit" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=218369969]
+modulate = Color(1, 1, 1, 0.36862746)
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="TextureRect" type="TextureRect" parent="LeftPanel/MarginContainer/menuoptons/exit" unique_id=986299978]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_mxens")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/exit" unique_id=217466101]
+layout_mode = 2
+text = "出去"
+label_settings = SubResource("LabelSettings_u0gvi")
