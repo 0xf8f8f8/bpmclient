@@ -23,10 +23,16 @@ func _input(event: InputEvent) -> void:
 				updateSelection()
 				AudioManager.fxPlaySlide.emit()
 		elif event.is_action_pressed("ui_accept"):
+			if Global.isInIntro:
+				Global.skipIntro.emit()
+				await get_tree().process_frame
 			if menuSelection == 0:
 				Global.enterSongSelection.emit()
 				Global.lockParralax = true
-				
+				AudioManager.fxPlayEnter.emit()
+			if menuSelection == 4:
+				Global.enterSettings.emit()
+				AudioManager.fxPlayEnter.emit()
 func updateSelection():
 	Global.moveBgParralax.emit(menuSelection)
 	if tweenSelection:

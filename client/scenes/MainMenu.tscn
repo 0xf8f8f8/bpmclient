@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cjtpoinnqr18w" path="res://client/scenes/MainMenu.gd" id="1_lrpbp"]
 [ext_resource type="Texture2D" uid="uid://ydujptxdxygc" path="res://client/icons/singleplayer.svg" id="2_lrpbp"]
-[ext_resource type="FontFile" uid="uid://cykramupxdj3r" path="res://client/fonts/WenYuanRoundedSC-Regular.otf" id="3_cx671"]
+[ext_resource type="FontFile" uid="uid://bws7hud6xpti2" path="res://client/fonts/SpaceGrotesk-Regular.ttf" id="3_lrpbp"]
 [ext_resource type="Texture2D" uid="uid://bejuxpwim4jky" path="res://client/icons/multiplayer.svg" id="4_u6fkc"]
 [ext_resource type="Texture2D" uid="uid://bwwutfqgjam1k" path="res://client/icons/mapeditor.svg" id="5_cx671"]
 [ext_resource type="Texture2D" uid="uid://cv74aqwndom2w" path="res://client/icons/announcemets.svg" id="6_2n514"]
@@ -19,7 +19,7 @@ fill_from = Vector2(0.20940171, 0.08974359)
 fill_to = Vector2(0.64102566, 0.13247864)
 
 [sub_resource type="FontVariation" id="FontVariation_cx671"]
-base_font = ExtResource("3_cx671")
+base_font = ExtResource("3_lrpbp")
 
 [sub_resource type="LabelSettings" id="LabelSettings_u0gvi"]
 font = SubResource("FontVariation_cx671")
@@ -67,7 +67,7 @@ theme_override_constants/margin_bottom = 30
 
 [node name="menuoptons" type="VBoxContainer" parent="LeftPanel/MarginContainer" unique_id=1756238128]
 layout_mode = 2
-theme_override_constants/separation = 1
+theme_override_constants/separation = 6
 alignment = 2
 
 [node name="singleplayer" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=1231054780]
@@ -86,7 +86,7 @@ stretch_mode = 5
 
 [node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/singleplayer" unique_id=87835810]
 layout_mode = 2
-text = "单人游戏"
+text = "singleplayer"
 label_settings = SubResource("LabelSettings_u0gvi")
 
 [node name="multiplayer" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=274804059]
@@ -105,7 +105,7 @@ stretch_mode = 5
 
 [node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/multiplayer" unique_id=2110392711]
 layout_mode = 2
-text = "多人游戏"
+text = "multiplayer"
 label_settings = SubResource("LabelSettings_u0gvi")
 
 [node name="edit" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=313351851]
@@ -124,7 +124,7 @@ stretch_mode = 5
 
 [node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/edit" unique_id=775636702]
 layout_mode = 2
-text = "编辑"
+text = "editor	"
 label_settings = SubResource("LabelSettings_u0gvi")
 
 [node name="announcements" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=1620114397]
@@ -143,7 +143,7 @@ stretch_mode = 5
 
 [node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/announcements" unique_id=895241183]
 layout_mode = 2
-text = "新闻"
+text = "news"
 label_settings = SubResource("LabelSettings_u0gvi")
 
 [node name="settings" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=700729183]
@@ -162,7 +162,7 @@ stretch_mode = 5
 
 [node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/settings" unique_id=570254203]
 layout_mode = 2
-text = "设置"
+text = "settings"
 label_settings = SubResource("LabelSettings_u0gvi")
 
 [node name="exit" type="HBoxContainer" parent="LeftPanel/MarginContainer/menuoptons" unique_id=218369969]
@@ -181,5 +181,5 @@ stretch_mode = 5
 
 [node name="Label" type="Label" parent="LeftPanel/MarginContainer/menuoptons/exit" unique_id=217466101]
 layout_mode = 2
-text = "出去"
+text = "exit"
 label_settings = SubResource("LabelSettings_u0gvi")

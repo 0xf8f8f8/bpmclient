@@ -10,13 +10,42 @@
 [ext_resource type="Texture2D" uid="uid://dnmq38s440x5l" path="res://client/icons/diffIcon.svg" id="5_msseh"]
 [ext_resource type="Script" uid="uid://tolmcm2teent" path="res://client/scenes/spectrum.gd" id="8_msseh"]
 [ext_resource type="Shader" uid="uid://cjp4ruqk3dmec" path="res://client/fx/Blur.gdshader" id="10_67eh8"]
+[ext_resource type="Script" uid="uid://dij5s7b5o8woj" path="res://client/scenes/settings.gd" id="10_c0v2h"]
+[ext_resource type="Script" uid="uid://imfpwollqtue" path="res://client/scenes/befGame.gd" id="10_c5jo0"]
 [ext_resource type="PackedScene" uid="uid://bl34p03pc4qll" path="res://client/scenes/SongSelector.tscn" id="10_msseh"]
 [ext_resource type="Script" uid="uid://3hti4eo0qavd" path="res://client/scenes/volumeMeter.gd" id="10_ni2ja"]
 [ext_resource type="Shader" uid="uid://cvwif1xmqm3ja" path="res://client/fx/radialProgress.gdshader" id="10_ttq7q"]
+[ext_resource type="Texture2D" uid="uid://yq4ieyp2e7c4" path="res://client/icons/kps.svg" id="11_xgp07"]
+[ext_resource type="Texture2D" uid="uid://b3h0dsv0djp10" path="res://client/icons/settings/setting.svg" id="11_xrio2"]
+[ext_resource type="Texture2D" uid="uid://3a535dwwj8wa" path="res://client/icons/settings/sound.svg" id="12_jd8tr"]
 [ext_resource type="FontFile" uid="uid://1l8kcdcaejr0" path="res://client/fonts/SpaceGrotesk-Medium.ttf" id="13_ak2sk"]
+[ext_resource type="Texture2D" uid="uid://cdoymyo8qamt6" path="res://client/icons/settings/display.svg" id="13_c0v2h"]
 [ext_resource type="Texture2D" uid="uid://bmji65k0nkwtt" path="res://client/icons/volumeMuted.svg" id="14_ak2sk"]
+[ext_resource type="Texture2D" uid="uid://dfg737nxjkovn" path="res://client/icons/settings/gameplay.svg" id="14_xgp07"]
+[ext_resource type="Texture2D" uid="uid://culmarkx54hmt" path="res://client/icons/settings/account.svg" id="15_c5jo0"]
 [ext_resource type="PackedScene" uid="uid://b2vrb7w1hjtuj" path="res://client/scenes/gameScene.tscn" id="16_7djww"]
-[ext_resource type="FontFile" uid="uid://c8fcwkdpto54a" path="res://client/fonts/SpaceGrotesk-Bold.ttf" id="17_kwj5u"]
+[ext_resource type="Texture2D" uid="uid://7ddoxk34o003" path="res://client/icons/settings/info.svg" id="16_swdkl"]
+[ext_resource type="Script" uid="uid://bgqglerkcylxx" path="res://addons/SmoothScroll/smooth_scroll_container.gd" id="17_nfr7e"]
+[ext_resource type="Texture2D" uid="uid://bwwutfqgjam1k" path="res://client/icons/mapeditor.svg" id="17_yvo81"]
+[ext_resource type="Script" uid="uid://bj8spcgl4fhnm" path="res://client/scenes/pause.gd" id="18_dbuof"]
+[ext_resource type="Script" uid="uid://b7h0k2h2qwlqv" path="res://addons/SmoothScroll/scroll_damper/expo_scroll_damper.gd" id="18_yvo81"]
+[ext_resource type="Texture2D" uid="uid://u0qbtsw1xyxh" path="res://client/gameElements/pause/pause_continue.svg" id="19_too7k"]
+[ext_resource type="Texture2D" uid="uid://di5hhlnt7t061" path="res://client/gameElements/pause/pause_restart.svg" id="20_dbuof"]
+[ext_resource type="FontFile" uid="uid://bws7hud6xpti2" path="res://client/fonts/SpaceGrotesk-Regular.ttf" id="20_q4e3k"]
+[ext_resource type="Texture2D" uid="uid://d14a6su0pc1er" path="res://client/icons/settings/switch_II.svg" id="21_an2oc"]
+[ext_resource type="Texture2D" uid="uid://cxtkvw5fm47g3" path="res://client/gameElements/pause/pause_quit.svg" id="21_ivrew"]
+[ext_resource type="Texture2D" uid="uid://dl8hyw0xp3fdt" path="res://client/icons/settings/switch_IO.svg" id="22_e86mn"]
+[ext_resource type="Texture2D" uid="uid://jv2e47ctgxv4" path="res://client/icons/openExternal.svg" id="23_jc7c5"]
+[ext_resource type="Texture2D" uid="uid://dk3ep6d17xyak" path="res://client/UIComponents/texture/handler.svg" id="24_jasjm"]
+[ext_resource type="Texture2D" uid="uid://dgb1ga0o3sh3l" path="res://client/icons/keyboardHints/volumeQuicker.svg" id="25_e86mn"]
+[ext_resource type="Texture2D" uid="uid://b0vgn772xx7at" path="res://client/images/Wordmark.svg" id="26_iw5b5"]
+[ext_resource type="Texture2D" uid="uid://c8oiuwwve2i6y" path="res://client/UIComponents/texture/sub.svg" id="26_jasjm"]
+[ext_resource type="FontFile" uid="uid://b8xycetgjy3l1" path="res://client/fonts/SpaceGrotesk-SemiBold.ttf" id="26_ka0iq"]
+[ext_resource type="FontFile" uid="uid://c8fcwkdpto54a" path="res://client/fonts/SpaceGrotesk-Bold.ttf" id="27_0rnfr"]
+[ext_resource type="Texture2D" uid="uid://dilfi718eqagm" path="res://client/UIComponents/texture/downscroll.svg" id="27_alkfl"]
+[ext_resource type="Texture2D" uid="uid://6po31r6dcn4m" path="res://client/UIComponents/texture/upscroll.svg" id="29_ka0iq"]
+[ext_resource type="Texture2D" uid="uid://b5c55jl874p2" path="res://client/UIComponents/texture/split.svg" id="30_iw5b5"]
+[ext_resource type="Texture2D" uid="uid://dvt60o14hkux1" path="res://client/images/turboGlobal.svg" id="35_c0v2h"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kcpiw"]
 skew = Vector2(0.3, 0)
@@ -92,6 +121,261 @@ shader_parameter/invert_gradient = false
 shader_parameter/tint_color = Color(0.023529412, 0.023529412, 0.023529412, 0)
 shader_parameter/tint_gradient_boost = 1.0
 
+[sub_resource type="Gradient" id="Gradient_c0v2h"]
+colors = PackedColorArray(0.023529412, 0.023529412, 0.023529412, 1, 0.023529412, 0.023529412, 0.023529412, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_dkr20"]
+gradient = SubResource("Gradient_c0v2h")
+fill_from = Vector2(1, 0.6818182)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hspdk"]
+texture = SubResource("GradientTexture2D_dkr20")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c5jo0"]
+shader = ExtResource("10_67eh8")
+shader_parameter/blur_amount = 0.0
+shader_parameter/mix_amount = 0.0
+shader_parameter/color_over = Color(0, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w4ej3"]
+shader = ExtResource("10_ttq7q")
+shader_parameter/base_color = Color(0.3882353, 1, 0.105882354, 1)
+shader_parameter/outer_bound = 0.4
+shader_parameter/inner_bound = 0.3
+shader_parameter/fill_direction = 1.0
+shader_parameter/progress = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t7fjv"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+border_width_left = 15
+border_width_top = 15
+border_width_right = 15
+border_width_bottom = 15
+border_color = Color(0, 0, 0, 0.446)
+corner_radius_top_left = 5151
+corner_radius_top_right = 5151
+corner_radius_bottom_right = 5151
+corner_radius_bottom_left = 5151
+
+[sub_resource type="LabelSettings" id="LabelSettings_xgp07"]
+font = ExtResource("27_0rnfr")
+font_size = 60
+font_color = Color(0.3882353, 1, 0.105882354, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_kw5yg"]
+font = ExtResource("26_ka0iq")
+font_size = 24
+font_color = Color(0.3882353, 1, 0.105882354, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_swdkl"]
+font = ExtResource("20_q4e3k")
+font_color = Color(1, 1, 1, 0.6)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2nk4p"]
+shader = ExtResource("10_67eh8")
+shader_parameter/blur_amount = 0.0
+shader_parameter/mix_amount = 0.0
+shader_parameter/color_over = Color(0, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_cm6a4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nhbve"]
+bg_color = Color(0.023529412, 0.023529412, 0.023529412, 0)
+
+[sub_resource type="FontVariation" id="FontVariation_blr5t"]
+base_font = ExtResource("3_gc70m")
+spacing_top = -16
+spacing_bottom = -14
+
+[sub_resource type="LabelSettings" id="LabelSettings_4yrs6"]
+font = SubResource("FontVariation_blr5t")
+font_size = 51
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jlf2k"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_y5he6"]
+shader = ExtResource("10_67eh8")
+shader_parameter/blur_amount = 0.0
+shader_parameter/mix_amount = 0.0
+shader_parameter/color_over = Color(0.023529412, 0.023529412, 0.023529412, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hw4lc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xgp07"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7djww"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kwj5u"]
+bg_color = Color(1, 1, 1, 0.047058824)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ssdoi"]
+
+[sub_resource type="Gradient" id="Gradient_jc7c5"]
+colors = PackedColorArray(0.3882353, 1, 0.105882354, 1, 0.38857287, 1, 0.106126174, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_c7td1"]
+gradient = SubResource("Gradient_jc7c5")
+fill_from = Vector2(1, 0.035353534)
+fill_to = Vector2(0.35353535, 0)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1u6bt"]
+texture = SubResource("GradientTexture2D_c7td1")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ssdoi"]
+bg_color = Color(0.3882353, 1, 0.105882354, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_thc7a"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t7fjv"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 0.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4k0sc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_blr5t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q4e3k"]
+bg_color = Color(0.3882353, 1, 0.105882354, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_naptv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q4e3k"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xgp07"]
+bg_color = Color(0.3882353, 1, 0.105882354, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c0v2h"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+border_width_left = 4
+border_color = Color(0.8001019, 0.8001019, 0.8001019, 0)
+
+[sub_resource type="Theme" id="Theme_jd8tr"]
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_xgp07")
+VScrollBar/styles/scroll = SubResource("StyleBoxFlat_c0v2h")
+VScrollBar/styles/scroll_focus = SubResource("StyleBoxFlat_c0v2h")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jd8tr"]
+
+[sub_resource type="Resource" id="Resource_shwiy"]
+script = ExtResource("18_yvo81")
+
+[sub_resource type="Resource" id="Resource_qij05"]
+script = ExtResource("18_yvo81")
+
+[sub_resource type="FontVariation" id="FontVariation_w4ej3"]
+base_font = ExtResource("20_q4e3k")
+spacing_bottom = -1
+
+[sub_resource type="LabelSettings" id="LabelSettings_w4ej3"]
+font = SubResource("FontVariation_w4ej3")
+font_size = 32
+font_color = Color(0.3882353, 1, 0.105882354, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4k0sc"]
+font = ExtResource("20_q4e3k")
+
+[sub_resource type="LabelSettings" id="LabelSettings_shwiy"]
+font = ExtResource("20_q4e3k")
+font_color = Color(0.3882353, 1, 0.105882354, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kw5yg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_thc7a"]
+bg_color = Color(0, 0, 0, 0.4745098)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qij05"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_0rnfr"]
+font = ExtResource("20_q4e3k")
+font_color = Color(1, 1, 1, 0.5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w4ej3"]
+content_margin_top = 12.0
+bg_color = Color(0.047058824, 0.047058824, 0.047058824, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4k0sc"]
+bg_color = Color(0.3882353, 1, 0.105882354, 1)
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_w4ej3"]
+color = Color(0.047058824, 0.047058824, 0.047058824, 1)
+grow_begin = 4.0
+grow_end = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_naptv"]
+bg_color = Color(0.047058824, 0.047058824, 0.047058824, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_alkfl"]
+gradient = SubResource("Gradient_jc7c5")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kw5yg"]
+texture = SubResource("GradientTexture2D_alkfl")
+
+[sub_resource type="LabelSettings" id="LabelSettings_blr5t"]
+font = ExtResource("13_ak2sk")
+font_color = Color(0.3882353, 1, 0.105882354, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_naptv"]
+font = ExtResource("20_q4e3k")
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_thc7a"]
+gradient = SubResource("Gradient_jc7c5")
+fill_from = Vector2(1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kod1d"]
+texture = SubResource("GradientTexture2D_thc7a")
+
+[sub_resource type="LabelSettings" id="LabelSettings_1acd7"]
+font = ExtResource("27_0rnfr")
+
+[sub_resource type="LabelSettings" id="LabelSettings_alkfl"]
+font = ExtResource("20_q4e3k")
+font_size = 9
+font_color = Color(1, 1, 1, 0.59800005)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ka0iq"]
+font = ExtResource("3_gc70m")
+font_size = 12
+font_color = Color(1, 1, 1, 0.37300003)
+
+[sub_resource type="LabelSettings" id="LabelSettings_t7fjv"]
+font = ExtResource("26_ka0iq")
+
+[sub_resource type="LabelSettings" id="LabelSettings_iw5b5"]
+font = ExtResource("20_q4e3k")
+font_color = Color(1, 1, 1, 0.6)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w4ej3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c0v2h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_blr5t"]
+bg_color = Color(0.047058824, 0.047058824, 0.047058824, 1)
+border_color = Color(0.3882353, 1, 0.105882354, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+corner_detail = 15
+expand_margin_left = 12.0
+expand_margin_top = 12.0
+expand_margin_right = 12.0
+expand_margin_bottom = 12.0
+shadow_color = Color(0, 0, 0, 0.36078432)
+shadow_size = 17
+shadow_offset = Vector2(0, 11.57)
+
+[sub_resource type="Resource" id="Resource_c0v2h"]
+script = ExtResource("18_yvo81")
+
+[sub_resource type="Resource" id="Resource_xgp07"]
+script = ExtResource("18_yvo81")
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_67eh8"]
 shader = ExtResource("10_67eh8")
 shader_parameter/blur_amount = 4.000000285
@@ -153,28 +437,20 @@ font = ExtResource("13_ak2sk")
 font_size = 14
 font_color = Color(1, 1, 1, 0.58431375)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_y5he6"]
-shader = ExtResource("10_67eh8")
-shader_parameter/blur_amount = 3.5410002631974997
-shader_parameter/mix_amount = 0.3600000171
-shader_parameter/color_over = Color(0, 0, 0, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ter4n"]
-bg_color = Color(0, 0, 0, 0.781)
-skew = Vector2(0.2, 0)
-
-[sub_resource type="LabelSettings" id="LabelSettings_y5he6"]
-font = ExtResource("17_kwj5u")
-font_size = 50
+[sub_resource type="LabelSettings" id="LabelSettings_c0v2h"]
+font = ExtResource("27_0rnfr")
 
 [node name="Control" type="Control" unique_id=292285393]
+clip_contents = true
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+offset_transform_enabled = true
 script = ExtResource("1_103ea")
+metadata/_edit_vertical_guides_ = [202.0]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=559708674]
 layout_mode = 1
@@ -188,10 +464,12 @@ color = Color(0.023529412, 0.023529412, 0.023529412, 1)
 [node name="bg" type="Panel" parent="." unique_id=1087302559]
 clip_children = 1
 layout_mode = 1
-anchors_preset = 9
+anchors_preset = -1
+anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 224.0
-offset_right = 1490.0
+offset_left = 200.0
+offset_right = 89.0
+grow_horizontal = 0
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_kcpiw")
 
@@ -210,46 +488,69 @@ metadata/_edit_lock_ = true
 [node name="SongInformation" type="HBoxContainer" parent="bg" unique_id=143258376]
 layout_mode = 1
 anchors_preset = -1
+anchor_left = 0.30800003
 anchor_top = 1.0
-anchor_right = 0.652
+anchor_right = 0.873
 anchor_bottom = 1.0
-offset_left = 341.0
+offset_left = -19.052032
 offset_top = -92.0
-offset_right = 116.33435
+offset_right = -146.08868
 offset_bottom = -30.0
 grow_horizontal = 2
 grow_vertical = 0
 scale = Vector2(1.305, 1.305)
+theme_override_constants/separation = 0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="bg/SongInformation" unique_id=1287124852]
 use_parent_material = true
 layout_mode = 2
+size_flags_horizontal = 3
 theme_override_constants/separation = -2
 
 [node name="SongTitle" type="Label" parent="bg/SongInformation/VBoxContainer" unique_id=1276002502]
 use_parent_material = true
+custom_minimum_size = Vector2(25, 0)
 layout_mode = 2
 text = "song_title"
 label_settings = SubResource("LabelSettings_u0gvi")
 vertical_alignment = 2
+text_overrun_behavior = 6
 
 [node name="songArtist" type="Label" parent="bg/SongInformation/VBoxContainer" unique_id=455907653]
 use_parent_material = true
+custom_minimum_size = Vector2(25, 0)
 layout_mode = 2
 text = "song_artist"
 label_settings = SubResource("LabelSettings_gj6a7")
 vertical_alignment = 2
+text_overrun_behavior = 6
 
-[node name="DifficultViewer" type="Panel" parent="bg/SongInformation" unique_id=283250961]
+[node name="Control" type="Control" parent="bg/SongInformation" unique_id=1475880385]
+custom_minimum_size = Vector2(100, 0)
+custom_maximum_size = Vector2(100, -1)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="DifficultViewer" type="Panel" parent="bg/SongInformation/Control" unique_id=283250961]
 self_modulate = Color(0.047058824, 0.74509805, 1, 1)
 use_parent_material = true
 custom_minimum_size = Vector2(100.555, 32)
-layout_mode = 2
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -100.555
+offset_top = -16.0
+offset_bottom = 16.0
+grow_horizontal = 0
+grow_vertical = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxTexture_u0gvi")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="bg/SongInformation/DifficultViewer" unique_id=1460200502]
+[node name="HBoxContainer" type="HBoxContainer" parent="bg/SongInformation/Control/DifficultViewer" unique_id=1460200502]
 use_parent_material = true
 layout_mode = 1
 anchors_preset = 15
@@ -258,7 +559,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TextureRect" type="TextureRect" parent="bg/SongInformation/DifficultViewer/HBoxContainer" unique_id=1519388813]
+[node name="TextureRect" type="TextureRect" parent="bg/SongInformation/Control/DifficultViewer/HBoxContainer" unique_id=1519388813]
 use_parent_material = true
 custom_minimum_size = Vector2(16, 16)
 layout_mode = 2
@@ -268,7 +569,7 @@ texture = ExtResource("5_msseh")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="bg/SongInformation/DifficultViewer/HBoxContainer" unique_id=1235676259]
+[node name="Label" type="Label" parent="bg/SongInformation/Control/DifficultViewer/HBoxContainer" unique_id=1235676259]
 use_parent_material = true
 custom_minimum_size = Vector2(53, 0)
 layout_mode = 2
@@ -304,17 +605,17 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("8_msseh")
 
-[node name="BottomBlur" type="Panel" parent="SubViewport" unique_id=776410214]
+[node name="BottomBlur" type="Panel" parent="SubViewport" unique_id=776410214 groups=["FadeBlur"]]
 material = SubResource("ShaderMaterial_6mfv6")
 custom_minimum_size = Vector2(0, 500)
-anchors_preset = 12
-anchor_top = 1.0
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = -19.0
-offset_bottom = 227.53998
+offset_top = 1400.0
+offset_bottom = 1132.0
 grow_horizontal = 2
-grow_vertical = 0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_hspdk")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2005923675]
 
@@ -327,16 +628,2179 @@ modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 metadata/_edit_lock_ = true
 
+[node name="Intro" type="CanvasLayer" parent="." unique_id=1194808671]
+visible = false
+script = ExtResource("10_c5jo0")
+
+[node name="ColorRect" type="ColorRect" parent="Intro" unique_id=363117733 groups=["Blur"]]
+material = SubResource("ShaderMaterial_c5jo0")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+color = Color(0, 0, 0, 0.8392157)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Intro" unique_id=380814528]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="p" type="Panel" parent="Intro/VBoxContainer" unique_id=1131507697]
+material = SubResource("ShaderMaterial_w4ej3")
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="bg" type="Panel" parent="Intro/VBoxContainer/p" unique_id=1158207853]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.5
+offset_top = -60.5
+offset_right = 60.5
+offset_bottom = 60.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_t7fjv")
+
+[node name="logo" type="TextureRect" parent="Intro/VBoxContainer/p" unique_id=1149431417]
+modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("11_xgp07")
+expand_mode = 1
+
+[node name="countdown" type="Label" parent="Intro/VBoxContainer/p" unique_id=1501790239]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -66.0
+offset_top = -10.5
+offset_right = 66.0
+offset_bottom = 10.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "3"
+label_settings = SubResource("LabelSettings_xgp07")
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="Intro/VBoxContainer" unique_id=1581354992]
+layout_mode = 2
+text = "Are you ready?"
+label_settings = SubResource("LabelSettings_kw5yg")
+
+[node name="Label2" type="Label" parent="Intro/VBoxContainer" unique_id=2039800408]
+layout_mode = 2
+text = "Prepare yourself!"
+label_settings = SubResource("LabelSettings_swdkl")
+horizontal_alignment = 1
+
+[node name="befGame" type="Timer" parent="Intro" unique_id=1402796690]
+wait_time = 4.0
+
+[node name="Game" parent="." unique_id=243282625 instance=ExtResource("16_7djww")]
+visible = false
+z_index = 440
+layout_mode = 1
+
+[node name="pause" type="CanvasLayer" parent="." unique_id=1576592910]
+visible = false
+script = ExtResource("18_dbuof")
+
+[node name="bg" type="ColorRect" parent="pause" unique_id=1793432082]
+material = SubResource("ShaderMaterial_2nk4p")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.69411767)
+
+[node name="TopPanel" parent="pause" unique_id=1017119719 instance=ExtResource("1_iwpey")]
+material = SubResource("ShaderMaterial_cm6a4")
+offset_bottom = 61.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_nhbve")
+
+[node name="Panel" parent="pause/TopPanel/HBoxContainer" parent_id_path=PackedInt32Array(1017119719, 555136830) index="0" unique_id=150706730]
+visible = false
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="pause" unique_id=911499715]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 136.0
+offset_top = -73.0
+offset_right = 526.0
+offset_bottom = 73.0
+grow_vertical = 2
+offset_transform_enabled = true
+theme_override_constants/separation = 35
+
+[node name="Control" type="Control" parent="pause/VBoxContainer3" unique_id=1108337293]
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="pause/VBoxContainer3/Control" unique_id=1504733176]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+
+[node name="TextureRect" type="TextureRect" parent="pause/VBoxContainer3/Control/HBoxContainer" unique_id=31195329]
+layout_mode = 2
+texture = ExtResource("19_too7k")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="pause/VBoxContainer3/Control/HBoxContainer" unique_id=24281632]
+layout_mode = 2
+text = "continue"
+label_settings = SubResource("LabelSettings_4yrs6")
+
+[node name="hitbox" type="Button" parent="pause/VBoxContainer3/Control" unique_id=654461856]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jlf2k")
+
+[node name="Control2" type="Control" parent="pause/VBoxContainer3" unique_id=31163826]
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="pause/VBoxContainer3/Control2" unique_id=185224831]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+
+[node name="TextureRect" type="TextureRect" parent="pause/VBoxContainer3/Control2/HBoxContainer" unique_id=170375257]
+layout_mode = 2
+texture = ExtResource("20_dbuof")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="pause/VBoxContainer3/Control2/HBoxContainer" unique_id=1092423336]
+layout_mode = 2
+text = "restart"
+label_settings = SubResource("LabelSettings_4yrs6")
+
+[node name="hitbox" type="Button" parent="pause/VBoxContainer3/Control2" unique_id=891027588]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jlf2k")
+
+[node name="Control3" type="Control" parent="pause/VBoxContainer3" unique_id=773903631]
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="pause/VBoxContainer3/Control3" unique_id=1018910583]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+
+[node name="TextureRect" type="TextureRect" parent="pause/VBoxContainer3/Control3/HBoxContainer" unique_id=354818794]
+layout_mode = 2
+texture = ExtResource("21_ivrew")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="pause/VBoxContainer3/Control3/HBoxContainer" unique_id=704933431]
+layout_mode = 2
+text = "quit"
+label_settings = SubResource("LabelSettings_4yrs6")
+
+[node name="hitbox" type="Button" parent="pause/VBoxContainer3/Control3" unique_id=1212735562]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_jlf2k")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jlf2k")
+
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=522968839]
 bus = &"music"
 
 [node name="fx" type="AudioStreamPlayer" parent="." unique_id=404169538]
 bus = &"fx"
 
+[node name="settings" type="CanvasLayer" parent="." unique_id=123294333]
+visible = false
+script = ExtResource("10_c0v2h")
+
+[node name="ColorRect" type="ColorRect" parent="settings" unique_id=518428857 groups=["Blur"]]
+material = SubResource("ShaderMaterial_y5he6")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+color = Color(0, 0, 0, 0.8392157)
+
+[node name="hitbox" type="Button" parent="settings/ColorRect" unique_id=997613902]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hw4lc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_xgp07")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_xgp07")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_xgp07")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_xgp07")
+
+[node name="Panel" type="Panel" parent="settings" unique_id=293035581]
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 495.0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_7djww")
+
+[node name="Panel" type="Panel" parent="settings/Panel" unique_id=1152353173]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_top = 45.0
+offset_right = 62.0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_kwj5u")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="settings/Panel/Panel" unique_id=1646304005]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="settings" type="Panel" parent="settings/Panel/Panel/VBoxContainer" unique_id=336871838]
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_ssdoi")
+
+[node name="Panel" type="Panel" parent="settings/Panel/Panel/VBoxContainer/settings" unique_id=1297757557]
+modulate = Color(1, 1, 1, 0.1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_1u6bt")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Panel/VBoxContainer/settings" unique_id=1460972592]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ssdoi")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Panel/VBoxContainer/settings" unique_id=414854090]
+modulate = Color(0.3882353, 1, 0.105882354, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_xrio2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="hitbox" type="Button" parent="settings/Panel/Panel/VBoxContainer/settings" unique_id=1827890506]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_thc7a")
+
+[node name="sound" type="Panel" parent="settings/Panel/Panel/VBoxContainer" unique_id=1377216890]
+modulate = Color(1, 1, 1, 0.5)
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_ssdoi")
+
+[node name="Panel" type="Panel" parent="settings/Panel/Panel/VBoxContainer/sound" unique_id=530542538]
+visible = false
+modulate = Color(1, 1, 1, 0.1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_1u6bt")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Panel/VBoxContainer/sound" unique_id=1743054601]
+visible = false
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ssdoi")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Panel/VBoxContainer/sound" unique_id=162391752]
+modulate = Color(0.3882353, 1, 0.105882354, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("12_jd8tr")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="hitbox" type="Button" parent="settings/Panel/Panel/VBoxContainer/sound" unique_id=934298598]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_thc7a")
+
+[node name="display" type="Panel" parent="settings/Panel/Panel/VBoxContainer" unique_id=1462681592]
+modulate = Color(1, 1, 1, 0.5)
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_ssdoi")
+
+[node name="Panel" type="Panel" parent="settings/Panel/Panel/VBoxContainer/display" unique_id=261478105]
+visible = false
+modulate = Color(1, 1, 1, 0.1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_1u6bt")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Panel/VBoxContainer/display" unique_id=27549655]
+visible = false
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ssdoi")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Panel/VBoxContainer/display" unique_id=1535195002]
+modulate = Color(0.3882353, 1, 0.105882354, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("13_c0v2h")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="hitbox" type="Button" parent="settings/Panel/Panel/VBoxContainer/display" unique_id=832328182]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_thc7a")
+
+[node name="gameplay" type="Panel" parent="settings/Panel/Panel/VBoxContainer" unique_id=880190625]
+modulate = Color(1, 1, 1, 0.5)
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_ssdoi")
+
+[node name="Panel" type="Panel" parent="settings/Panel/Panel/VBoxContainer/gameplay" unique_id=367308262]
+visible = false
+modulate = Color(1, 1, 1, 0.1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_1u6bt")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Panel/VBoxContainer/gameplay" unique_id=622368554]
+visible = false
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ssdoi")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Panel/VBoxContainer/gameplay" unique_id=373385686]
+modulate = Color(0.3882353, 1, 0.105882354, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("14_xgp07")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="hitbox" type="Button" parent="settings/Panel/Panel/VBoxContainer/gameplay" unique_id=917316053]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_thc7a")
+
+[node name="account" type="Panel" parent="settings/Panel/Panel/VBoxContainer" unique_id=1522312771]
+modulate = Color(1, 1, 1, 0.5)
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_ssdoi")
+
+[node name="Panel" type="Panel" parent="settings/Panel/Panel/VBoxContainer/account" unique_id=1426094969]
+visible = false
+modulate = Color(1, 1, 1, 0.1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_1u6bt")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Panel/VBoxContainer/account" unique_id=1293585989]
+visible = false
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ssdoi")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Panel/VBoxContainer/account" unique_id=1861144504]
+modulate = Color(0.3882353, 1, 0.105882354, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("15_c5jo0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="hitbox" type="Button" parent="settings/Panel/Panel/VBoxContainer/account" unique_id=493105920]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_thc7a")
+
+[node name="about" type="Panel" parent="settings/Panel/Panel/VBoxContainer" unique_id=1617510667]
+modulate = Color(1, 1, 1, 0.5)
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_ssdoi")
+
+[node name="Panel" type="Panel" parent="settings/Panel/Panel/VBoxContainer/about" unique_id=380122993]
+visible = false
+modulate = Color(1, 1, 1, 0.1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_1u6bt")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Panel/VBoxContainer/about" unique_id=1390328973]
+visible = false
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ssdoi")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Panel/VBoxContainer/about" unique_id=18308937]
+modulate = Color(0.3882353, 1, 0.105882354, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("16_swdkl")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="hitbox" type="Button" parent="settings/Panel/Panel/VBoxContainer/about" unique_id=1856512156]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_thc7a")
+
+[node name="Panel2" type="Panel" parent="settings/Panel" unique_id=942877212]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 62.0
+offset_bottom = 45.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_kwj5u")
+
+[node name="TextEdit" type="TextEdit" parent="settings/Panel/Panel2" unique_id=1226595695]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("13_ak2sk")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_t7fjv")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4k0sc")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_blr5t")
+placeholder_text = "Search settings"
+minimap_width = 70
+
+[node name="back" type="Panel" parent="settings/Panel" unique_id=50800141]
+layout_mode = 1
+offset_right = 62.0
+offset_bottom = 45.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_q4e3k")
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/back" unique_id=1634361789]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.0
+offset_top = -11.0
+offset_right = 11.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("17_yvo81")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="hitbox" type="Button" parent="settings/Panel/back" unique_id=619240757]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_naptv")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_naptv")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_naptv")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_q4e3k")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_q4e3k")
+
+[node name="Control" type="Control" parent="settings/Panel" unique_id=2088420311]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 62.0
+offset_top = 45.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SmoothScrollContainer" type="ScrollContainer" parent="settings/Panel/Control" unique_id=558979904]
+clip_contents = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_jd8tr")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jd8tr")
+script = ExtResource("17_nfr7e")
+wheel_scroll_damper = SubResource("Resource_shwiy")
+dragging_scroll_damper = SubResource("Resource_qij05")
+drag_with_mouse = false
+drag_with_touch = false
+metadata/_custom_type_script = "uid://bgqglerkcylxx"
+
+[node name="Control" type="MarginContainer" parent="settings/Panel/Control/SmoothScrollContainer" unique_id=901615714]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control" unique_id=740870142]
+layout_mode = 2
+theme_override_constants/separation = 8
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="settings" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=164878991]
+layout_mode = 2
+mouse_filter = 1
+text = "General"
+label_settings = SubResource("LabelSettings_w4ej3")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1119401465]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer" unique_id=96028739]
+layout_mode = 2
+mouse_filter = 1
+text = "Language"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer" unique_id=421625069]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "English (USA)"
+label_settings = SubResource("LabelSettings_shwiy")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer/Label2" unique_id=37260471]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer" unique_id=212663769]
+self_modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(8, 15)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("21_an2oc")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1201663812]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer2" unique_id=2020818216]
+layout_mode = 2
+mouse_filter = 1
+text = "Region"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer2" unique_id=1129709507]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Global"
+label_settings = SubResource("LabelSettings_shwiy")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer2/Label2" unique_id=1836111112]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+disabled = true
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer2" unique_id=1450790871]
+visible = false
+self_modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(8, 15)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("22_e86mn")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1512315880]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer3" unique_id=2032044462]
+layout_mode = 2
+mouse_filter = 1
+text = "Game keybinds"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer3" unique_id=1184096608]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Set up"
+label_settings = SubResource("LabelSettings_shwiy")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer3/Label2" unique_id=1368244594]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer3" unique_id=24428917]
+self_modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(15, 15)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("23_jc7c5")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=868250237]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer" unique_id=2095644576]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer/HBoxContainer4" unique_id=1382558092]
+layout_mode = 2
+mouse_filter = 1
+text = "UI Scale"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer/HBoxContainer4" unique_id=2111682117]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "1.0x"
+label_settings = SubResource("LabelSettings_0rnfr")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer/HBoxContainer4/Label2" unique_id=1370734875]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="HSlider" type="HSlider" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer" unique_id=1425067710]
+layout_mode = 2
+mouse_filter = 1
+theme_override_icons/grabber = ExtResource("24_jasjm")
+theme_override_icons/grabber_highlight = ExtResource("24_jasjm")
+theme_override_icons/grabber_disabled = ExtResource("24_jasjm")
+theme_override_icons/tick = ExtResource("24_jasjm")
+theme_override_styles/slider = SubResource("StyleBoxFlat_w4ej3")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_4k0sc")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_4k0sc")
+min_value = 0.8
+max_value = 1.2
+step = 0.1
+value = 0.8
+scrollable = false
+ticks_on_borders = true
+ticks_position = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HSeparator" type="HSeparator" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=437398280]
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/separator = SubResource("StyleBoxLine_w4ej3")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="sound" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=2099365346]
+layout_mode = 2
+mouse_filter = 1
+text = "Sound"
+label_settings = SubResource("LabelSettings_w4ej3")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1584928334]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_naptv")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/Panel" unique_id=80561677]
+modulate = Color(1, 1, 1, 0.1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -205.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_kw5yg")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/Panel" unique_id=1265209565]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = -0.5
+offset_right = 3.0
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ssdoi")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="MarginContainer" type="MarginContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/Panel" unique_id=224324884]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/Panel/MarginContainer" unique_id=1499131172]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/Panel/MarginContainer/VBoxContainer" unique_id=829995477]
+layout_mode = 2
+mouse_filter = 1
+text = "Hint"
+label_settings = SubResource("LabelSettings_blr5t")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/Panel/MarginContainer/VBoxContainer" unique_id=723721557]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=2022743651]
+layout_mode = 2
+mouse_filter = 1
+text = "Use"
+label_settings = SubResource("LabelSettings_naptv")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1293134397]
+custom_minimum_size = Vector2(71, 0)
+layout_mode = 2
+texture = ExtResource("25_e86mn")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label3" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=169813154]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "to control volume quickly"
+label_settings = SubResource("LabelSettings_naptv")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1809818794]
+layout_mode = 2
+size_flags_horizontal = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer2" unique_id=507092857]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer2/HBoxContainer4" unique_id=183249311]
+layout_mode = 2
+mouse_filter = 1
+text = "General volume"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer2/HBoxContainer4" unique_id=1908287238]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "50%"
+label_settings = SubResource("LabelSettings_0rnfr")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer2/HBoxContainer4/Label2" unique_id=16462985]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="genVol" type="HSlider" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer2" unique_id=2000260212]
+layout_mode = 2
+mouse_filter = 1
+theme_override_icons/grabber = ExtResource("24_jasjm")
+theme_override_icons/grabber_highlight = ExtResource("24_jasjm")
+theme_override_icons/grabber_disabled = ExtResource("24_jasjm")
+theme_override_icons/tick = ExtResource("24_jasjm")
+theme_override_styles/slider = SubResource("StyleBoxFlat_w4ej3")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_4k0sc")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_4k0sc")
+value = 50.0
+scrollable = false
+ticks_on_borders = true
+ticks_position = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=552477247]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer4" unique_id=1435637329]
+custom_minimum_size = Vector2(15.42, 35)
+layout_mode = 2
+size_flags_vertical = 0
+texture = ExtResource("26_jasjm")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer4" unique_id=1602213033]
+layout_mode = 2
+size_flags_horizontal = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer4/VBoxContainer2" unique_id=639171486]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer4/VBoxContainer2/HBoxContainer4" unique_id=419345732]
+layout_mode = 2
+mouse_filter = 1
+text = "Music	"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer4/VBoxContainer2/HBoxContainer4" unique_id=1142215482]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "50%"
+label_settings = SubResource("LabelSettings_0rnfr")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer4/VBoxContainer2/HBoxContainer4/Label2" unique_id=1644196711]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="musicVol" type="HSlider" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer4/VBoxContainer2" unique_id=776474311]
+layout_mode = 2
+mouse_filter = 1
+theme_override_icons/grabber = ExtResource("24_jasjm")
+theme_override_icons/grabber_highlight = ExtResource("24_jasjm")
+theme_override_icons/grabber_disabled = ExtResource("24_jasjm")
+theme_override_icons/tick = ExtResource("24_jasjm")
+theme_override_styles/slider = SubResource("StyleBoxFlat_w4ej3")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_4k0sc")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_4k0sc")
+value = 50.0
+scrollable = false
+ticks_on_borders = true
+ticks_position = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1034718039]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer5" unique_id=1876992278]
+custom_minimum_size = Vector2(15.42, 35)
+layout_mode = 2
+size_flags_vertical = 0
+texture = ExtResource("26_jasjm")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer5" unique_id=1735942055]
+layout_mode = 2
+size_flags_horizontal = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer5/VBoxContainer2" unique_id=1485814534]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer5/VBoxContainer2/HBoxContainer4" unique_id=952460602]
+layout_mode = 2
+mouse_filter = 1
+text = "Effects"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer5/VBoxContainer2/HBoxContainer4" unique_id=454092095]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "50%"
+label_settings = SubResource("LabelSettings_0rnfr")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer5/VBoxContainer2/HBoxContainer4/Label2" unique_id=1579310770]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="fxVol" type="HSlider" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer5/VBoxContainer2" unique_id=388309852]
+layout_mode = 2
+mouse_filter = 1
+theme_override_icons/grabber = ExtResource("24_jasjm")
+theme_override_icons/grabber_highlight = ExtResource("24_jasjm")
+theme_override_icons/grabber_disabled = ExtResource("24_jasjm")
+theme_override_icons/tick = ExtResource("24_jasjm")
+theme_override_styles/slider = SubResource("StyleBoxFlat_w4ej3")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_4k0sc")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_4k0sc")
+value = 50.0
+scrollable = false
+ticks_on_borders = true
+ticks_position = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=449468585]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer6" unique_id=1304008661]
+layout_mode = 2
+mouse_filter = 1
+text = "Note hit sounds"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer6" unique_id=513676783]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Disabled"
+label_settings = SubResource("LabelSettings_shwiy")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer6/Label2" unique_id=750638474]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer6" unique_id=200714650]
+self_modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(8, 15)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("21_an2oc")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=46795280]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer7" unique_id=654766930]
+layout_mode = 2
+mouse_filter = 1
+text = "Window in-out focus effects"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer7" unique_id=1372679882]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Enabled"
+label_settings = SubResource("LabelSettings_shwiy")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer7/Label2" unique_id=1262373938]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer7" unique_id=35836417]
+self_modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(8, 15)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("21_an2oc")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HSeparator2" type="HSeparator" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=969835713]
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/separator = SubResource("StyleBoxLine_w4ej3")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="display" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1615830257]
+layout_mode = 2
+mouse_filter = 1
+text = "Display"
+label_settings = SubResource("LabelSettings_w4ej3")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer8" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=720097389]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer8" unique_id=650188811]
+layout_mode = 2
+mouse_filter = 1
+text = "Display mode"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer8" unique_id=1840506231]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Windowed"
+label_settings = SubResource("LabelSettings_shwiy")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer8/Label2" unique_id=1237702673]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer8" unique_id=383586014]
+self_modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(8, 15)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("21_an2oc")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer9" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=107690645]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer9" unique_id=1845384173]
+layout_mode = 2
+mouse_filter = 1
+text = "Display resolution"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer9" unique_id=307942288]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "1920x1080"
+label_settings = SubResource("LabelSettings_shwiy")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer9/Label2" unique_id=923916866]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer9" unique_id=1417812614]
+self_modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(8, 15)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("21_an2oc")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1173427980]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer3" unique_id=558025287]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer3/HBoxContainer4" unique_id=1630197498]
+layout_mode = 2
+mouse_filter = 1
+text = "FPS Limit"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer3/HBoxContainer4" unique_id=214291086]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "60"
+label_settings = SubResource("LabelSettings_0rnfr")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer3/HBoxContainer4/Label2" unique_id=597690695]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="HSlider" type="HSlider" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer3" unique_id=621489345]
+layout_mode = 2
+mouse_filter = 1
+theme_override_icons/grabber = ExtResource("24_jasjm")
+theme_override_icons/grabber_highlight = ExtResource("24_jasjm")
+theme_override_icons/grabber_disabled = ExtResource("24_jasjm")
+theme_override_icons/tick = ExtResource("24_jasjm")
+theme_override_styles/slider = SubResource("StyleBoxFlat_w4ej3")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_4k0sc")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_4k0sc")
+min_value = 0.5
+max_value = 2.0
+step = 0.1
+value = 1.0
+scrollable = false
+ticks_on_borders = true
+ticks_position = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer12" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1577924518]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer12" unique_id=582434922]
+custom_minimum_size = Vector2(12.72, 11.965)
+layout_mode = 2
+size_flags_vertical = 0
+texture = ExtResource("26_jasjm")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer10" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer12" unique_id=947189298]
+layout_mode = 2
+size_flags_horizontal = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer12/HBoxContainer10" unique_id=669839012]
+layout_mode = 2
+mouse_filter = 1
+text = "VSync"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer12/HBoxContainer10" unique_id=1367876793]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Disabled"
+label_settings = SubResource("LabelSettings_shwiy")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer12/HBoxContainer10/Label2" unique_id=53822373]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer12/HBoxContainer10" unique_id=322711528]
+self_modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(8, 15)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("21_an2oc")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer11" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1909840051]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer11" unique_id=887437849]
+layout_mode = 2
+mouse_filter = 1
+text = "Show FPS"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer11" unique_id=666151885]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Disabled"
+label_settings = SubResource("LabelSettings_shwiy")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer11/Label2" unique_id=1121899634]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer11" unique_id=1683027426]
+self_modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(8, 15)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("21_an2oc")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HSeparator3" type="HSeparator" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1587264238]
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/separator = SubResource("StyleBoxLine_w4ej3")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="gameplay" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1305396432]
+layout_mode = 2
+mouse_filter = 1
+text = "Gameplay"
+label_settings = SubResource("LabelSettings_w4ej3")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer10" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1848054608]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer10" unique_id=1421603012]
+layout_mode = 2
+mouse_filter = 1
+text = "Scroll mode"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer10" unique_id=1006888621]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Downscroll"
+label_settings = SubResource("LabelSettings_shwiy")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer10/Label2" unique_id=1417643971]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer10" unique_id=2136990049]
+visible = false
+self_modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(8, 15)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("21_an2oc")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer13" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=890693661]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13" unique_id=1963179276]
+custom_minimum_size = Vector2(0, 133)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Control" type="Control" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel" unique_id=877980048]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel/Control" unique_id=52522893]
+modulate = Color(1, 1, 1, 0.1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_kod1d")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel/Control" unique_id=1887153692]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -3.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ssdoi")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel" unique_id=1297612142]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel/VBoxContainer" unique_id=1032380673]
+modulate = Color(0.3882353, 1, 0.105882354, 1)
+custom_minimum_size = Vector2(80, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("27_alkfl")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel/VBoxContainer" unique_id=946934401]
+layout_mode = 2
+mouse_filter = 1
+text = "Downscroll"
+label_settings = SubResource("LabelSettings_1acd7")
+horizontal_alignment = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel/VBoxContainer" unique_id=1698454728]
+layout_mode = 2
+mouse_filter = 1
+text = "Arrows goes down"
+label_settings = SubResource("LabelSettings_alkfl")
+horizontal_alignment = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13" unique_id=369900598]
+custom_minimum_size = Vector2(0, 133)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Control" type="Control" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel2" unique_id=1038056982]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel2/Control" unique_id=1459292938]
+modulate = Color(1, 1, 1, 0.1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_kod1d")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel2/Control" unique_id=1632215893]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -3.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ssdoi")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel2" unique_id=416745408]
+modulate = Color(1, 1, 1, 0.4)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel2/VBoxContainer" unique_id=1799947537]
+custom_minimum_size = Vector2(80, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("29_ka0iq")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel2/VBoxContainer" unique_id=1243541428]
+layout_mode = 2
+mouse_filter = 1
+text = "Upscroll"
+label_settings = SubResource("LabelSettings_1acd7")
+horizontal_alignment = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel2/VBoxContainer" unique_id=1255144854]
+layout_mode = 2
+mouse_filter = 1
+text = "Arrows goes up"
+label_settings = SubResource("LabelSettings_alkfl")
+horizontal_alignment = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel3" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13" unique_id=1388839901]
+custom_minimum_size = Vector2(0, 133)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Control" type="Control" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel3" unique_id=1176927905]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel3/Control" unique_id=165116456]
+modulate = Color(1, 1, 1, 0.1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_kod1d")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Panel2" type="Panel" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel3/Control" unique_id=1144776731]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -3.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ssdoi")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel3" unique_id=980777633]
+modulate = Color(1, 1, 1, 0.4)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel3/VBoxContainer" unique_id=1307586182]
+custom_minimum_size = Vector2(80, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("30_iw5b5")
+expand_mode = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel3/VBoxContainer" unique_id=1700288520]
+layout_mode = 2
+mouse_filter = 1
+text = "Splitscroll"
+label_settings = SubResource("LabelSettings_1acd7")
+horizontal_alignment = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/HBoxContainer13/Panel3/VBoxContainer" unique_id=199704305]
+layout_mode = 2
+mouse_filter = 1
+text = "Split arrows～"
+label_settings = SubResource("LabelSettings_alkfl")
+horizontal_alignment = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1600867647]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer4" unique_id=1104687057]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer4/HBoxContainer4" unique_id=1701055675]
+layout_mode = 2
+mouse_filter = 1
+text = "Scroll speed"
+label_settings = SubResource("LabelSettings_4k0sc")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer4/HBoxContainer4" unique_id=1466556947]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "1.1x"
+label_settings = SubResource("LabelSettings_0rnfr")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Button" type="Button" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer4/HBoxContainer4/Label2" unique_id=655919080]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_kw5yg")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_thc7a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qij05")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+metadata/_edit_lock_ = true
+
+[node name="HSlider" type="HSlider" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer4" unique_id=1679020993]
+layout_mode = 2
+mouse_filter = 1
+theme_override_icons/grabber = ExtResource("24_jasjm")
+theme_override_icons/grabber_highlight = ExtResource("24_jasjm")
+theme_override_icons/grabber_disabled = ExtResource("24_jasjm")
+theme_override_styles/slider = SubResource("StyleBoxFlat_w4ej3")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_4k0sc")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_4k0sc")
+min_value = 1.0
+max_value = 4.0
+step = 0.1
+value = 1.0
+scrollable = false
+tick_count = 3
+ticks_on_borders = true
+ticks_position = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer4" unique_id=1018781330]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer4/HBoxContainer" unique_id=1277423933]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "1x"
+label_settings = SubResource("LabelSettings_ka0iq")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer4/HBoxContainer" unique_id=901153561]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "2x"
+label_settings = SubResource("LabelSettings_ka0iq")
+horizontal_alignment = 1
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label3" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer4/HBoxContainer" unique_id=477270772]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "4x"
+label_settings = SubResource("LabelSettings_ka0iq")
+horizontal_alignment = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HSeparator4" type="HSeparator" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=567232860]
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/separator = SubResource("StyleBoxLine_w4ej3")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="about" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=930891376]
+layout_mode = 2
+mouse_filter = 1
+text = "About us"
+label_settings = SubResource("LabelSettings_w4ej3")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=1692002552]
+layout_mode = 2
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer5" unique_id=1508877854]
+custom_minimum_size = Vector2(140, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+texture = ExtResource("26_iw5b5")
+expand_mode = 1
+stretch_mode = 5
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer5" unique_id=636497455]
+layout_mode = 2
+mouse_filter = 1
+text = "bpm Client v4.1.2"
+label_settings = SubResource("LabelSettings_t7fjv")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label2" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer5" unique_id=2092379207]
+layout_mode = 2
+mouse_filter = 1
+text = "You’re using the last version of this client.
+
+bpm is a VSRG based on global competitive multiplayer. bpm is an project that currently is development. We really hope you like it, please always remember to takes breaks while playing to not .
+
+Stop playing intermediately if you notice nausea or another not normal symptom!!"
+label_settings = SubResource("LabelSettings_iw5b5")
+autowrap_mode = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HSeparator" type="HSeparator" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer5" unique_id=1010512391]
+layout_mode = 2
+mouse_filter = 1
+theme_override_constants/separation = 36
+theme_override_styles/separator = SubResource("StyleBoxEmpty_w4ej3")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="Label3" type="Label" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer5" unique_id=1653134827]
+layout_mode = 2
+mouse_filter = 1
+text = "Made with love by"
+label_settings = SubResource("LabelSettings_iw5b5")
+horizontal_alignment = 1
+autowrap_mode = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="TextureRect2" type="TextureRect" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer/VBoxContainer5" unique_id=1974799599]
+custom_minimum_size = Vector2(149, 33)
+layout_mode = 2
+texture = ExtResource("35_c0v2h")
+expand_mode = 1
+stretch_mode = 5
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="HSeparator5" type="HSeparator" parent="settings/Panel/Control/SmoothScrollContainer/Control/VBoxContainer" unique_id=68462686]
+layout_mode = 2
+mouse_filter = 1
+theme_override_constants/separation = 200
+theme_override_styles/separator = SubResource("StyleBoxEmpty_c0v2h")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="contextmenu" type="Panel" parent="settings/Panel/Control" unique_id=1769093704]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -186.0
+offset_top = 64.0
+offset_right = -23.0
+offset_bottom = 64.0
+grow_horizontal = 0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_blr5t")
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="SmoothScrollContainer" type="ScrollContainer" parent="settings/Panel/Control/contextmenu" unique_id=1504088494]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+script = ExtResource("17_nfr7e")
+wheel_scroll_damper = SubResource("Resource_c0v2h")
+dragging_scroll_damper = SubResource("Resource_xgp07")
+metadata/_custom_type_script = "uid://bgqglerkcylxx"
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="settings/Panel/Control/contextmenu/SmoothScrollContainer" unique_id=1910932815]
+layout_mode = 2
+size_flags_horizontal = 3
+metadata/_smooth_scroll_default_mouse_filter_set = true
+
 [node name="VolumeMeter" type="CanvasLayer" parent="." unique_id=1054772730]
 script = ExtResource("10_ni2ja")
 
 [node name="Volume" type="Control" parent="VolumeMeter" unique_id=2143844173]
+visible = false
 layout_mode = 3
 anchors_preset = 3
 anchor_left = 1.0
@@ -437,59 +2901,55 @@ texture = ExtResource("14_ak2sk")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="TopPanel" parent="." unique_id=1017119719 instance=ExtResource("1_iwpey")]
+[node name="TopPanel" parent="." unique_id=479927356 instance=ExtResource("1_iwpey")]
 z_index = 15
 layout_mode = 1
 offset_bottom = 121.0
 
-[node name="Game" parent="." unique_id=243282625 instance=ExtResource("16_7djww")]
+[node name="_DEVELOPERSTATUS" type="CanvasLayer" parent="." unique_id=1708401343]
 visible = false
-z_index = 440
-layout_mode = 1
 
-[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=123294333]
-
-[node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=518428857]
-material = SubResource("ShaderMaterial_y5he6")
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-size_flags_horizontal = 3
-
-[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer2" unique_id=734329775]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-
-[node name="Control" type="Control" parent="CanvasLayer2/MarginContainer" unique_id=983076436]
-layout_mode = 2
-
-[node name="Panel" type="Panel" parent="CanvasLayer2/MarginContainer/Control" unique_id=1999215559]
-layout_mode = 1
-anchors_preset = 11
+[node name="ColorRect" type="ColorRect" parent="_DEVELOPERSTATUS" unique_id=1180769272]
+anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -627.0
-offset_right = 333.0
+offset_left = -299.0
+offset_bottom = 87.0
 grow_horizontal = 0
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_ter4n")
+color = Color(0, 0, 0, 1)
 
-[node name="Label" type="Label" parent="CanvasLayer2/MarginContainer/Control/Panel" unique_id=618846356]
+[node name="HBoxContainer" type="HBoxContainer" parent="_DEVELOPERSTATUS/ColorRect" unique_id=1331116184]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.075
-anchor_right = 0.075
-offset_left = 24.0
-offset_top = 40.0
-offset_right = 124.0
-offset_bottom = 108.0
-text = "设置"
-label_settings = SubResource("LabelSettings_y5he6")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="_DEVELOPERSTATUS/ColorRect/HBoxContainer" unique_id=868955217]
+layout_mode = 2
+texture = ExtResource("26_iw5b5")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="_DEVELOPERSTATUS/ColorRect/HBoxContainer" unique_id=866153909]
+layout_mode = 2
+theme_override_constants/separation = -2
+alignment = 1
+
+[node name="Label" type="Label" parent="_DEVELOPERSTATUS/ColorRect/HBoxContainer/VBoxContainer" unique_id=799450558]
+layout_mode = 2
+text = "fps 1"
+label_settings = SubResource("LabelSettings_c0v2h")
+
+[node name="Label2" type="Label" parent="_DEVELOPERSTATUS/ColorRect/HBoxContainer/VBoxContainer" unique_id=388928822]
+layout_mode = 2
+text = "process 41401ms"
+label_settings = SubResource("LabelSettings_c0v2h")
+
+[node name="Label3" type="Label" parent="_DEVELOPERSTATUS/ColorRect/HBoxContainer/VBoxContainer" unique_id=558775437]
+layout_mode = 2
+text = "client: 1100"
+label_settings = SubResource("LabelSettings_c0v2h")
+
+[editable path="pause/TopPanel"]

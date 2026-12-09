@@ -2,13 +2,14 @@
 
 [ext_resource type="Script" uid="uid://beftlpwdak34p" path="res://client/scenes/game.gd" id="1_sydio"]
 [ext_resource type="Shader" uid="uid://cjp4ruqk3dmec" path="res://client/fx/Blur.gdshader" id="2_gosks"]
-[ext_resource type="Texture2D" uid="uid://ccbgenk2q3r3j" path="res://client/gameElements/receptor.svg" id="3_gosks"]
+[ext_resource type="Texture2D" uid="uid://ccbgenk2q3r3j" path="res://client/gameElements/defaultSkin/receptor.svg" id="3_gosks"]
 [ext_resource type="FontFile" uid="uid://c8fcwkdpto54a" path="res://client/fonts/SpaceGrotesk-Bold.ttf" id="3_vpw5k"]
 [ext_resource type="Texture2D" uid="uid://cxtloagdnqom4" path="res://client/icons/score.svg" id="4_sydio"]
 [ext_resource type="Texture2D" uid="uid://2ds8hx0j7no8" path="res://client/icons/心.svg" id="4_vpw5k"]
 [ext_resource type="FontFile" uid="uid://bws7hud6xpti2" path="res://client/fonts/SpaceGrotesk-Regular.ttf" id="5_cy5uw"]
 [ext_resource type="Texture2D" uid="uid://7je3ux0anj70" path="res://client/icons/acc.svg" id="6_f8kw4"]
 [ext_resource type="Texture2D" uid="uid://yq4ieyp2e7c4" path="res://client/icons/kps.svg" id="7_yyg68"]
+[ext_resource type="Texture2D" uid="uid://dwjkh8lo6l3o4" path="res://client/gameElements/judgements/good.svg" id="10_sydio"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_kcpiw"]
 shader = ExtResource("2_gosks")
@@ -42,6 +43,12 @@ spacing_bottom = -11
 font = SubResource("FontVariation_8bj4r")
 font_size = 48
 
+[sub_resource type="LabelSettings" id="LabelSettings_w4ej3"]
+font = ExtResource("3_vpw5k")
+font_size = 64
+outline_size = 16
+outline_color = Color(0, 0, 0, 1)
+
 [node name="Game" type="Control" unique_id=243282625]
 layout_mode = 3
 anchors_preset = 15
@@ -51,17 +58,30 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_sydio")
 
-[node name="GameArea" type="Control" parent="." unique_id=918590964]
+[node name="debug" type="ColorRect" parent="." unique_id=967898767]
+visible = false
 layout_mode = 1
-anchor_left = 0.337
-anchor_right = 0.66300005
+anchors_preset = 15
+anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 1.6399841
-offset_right = -1.6400757
 grow_horizontal = 2
 grow_vertical = 2
+color = Color(1, 0, 1, 1)
 
-[node name="Bg" type="ColorRect" parent="GameArea" unique_id=93937492]
+[node name="c" type="AspectRatioContainer" parent="." unique_id=1845154112]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+ratio = 0.6
+alignment_vertical = 2
+
+[node name="GameArea" type="Control" parent="c" unique_id=918590964]
+layout_mode = 2
+
+[node name="Bg" type="ColorRect" parent="c/GameArea" unique_id=93937492]
 material = SubResource("ShaderMaterial_kcpiw")
 layout_mode = 1
 anchors_preset = 15
@@ -70,7 +90,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Receptors" type="HBoxContainer" parent="GameArea" unique_id=186143702]
+[node name="Receptors" type="HBoxContainer" parent="c/GameArea" unique_id=186143702]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 1.0
@@ -82,14 +102,14 @@ grow_horizontal = 2
 grow_vertical = 0
 alignment = 1
 
-[node name="Left" type="TextureRect" parent="GameArea/Receptors" unique_id=1818303027]
+[node name="Left" type="TextureRect" parent="c/GameArea/Receptors" unique_id=1818303027]
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("3_gosks")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Down" type="TextureRect" parent="GameArea/Receptors" unique_id=1379525111]
+[node name="Down" type="TextureRect" parent="c/GameArea/Receptors" unique_id=1379525111]
 layout_mode = 2
 size_flags_horizontal = 3
 offset_transform_enabled = true
@@ -98,7 +118,7 @@ texture = ExtResource("3_gosks")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Up" type="TextureRect" parent="GameArea/Receptors" unique_id=1423329439]
+[node name="Up" type="TextureRect" parent="c/GameArea/Receptors" unique_id=1423329439]
 layout_mode = 2
 size_flags_horizontal = 3
 offset_transform_enabled = true
@@ -107,7 +127,7 @@ texture = ExtResource("3_gosks")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Right" type="TextureRect" parent="GameArea/Receptors" unique_id=1745695398]
+[node name="Right" type="TextureRect" parent="c/GameArea/Receptors" unique_id=1745695398]
 layout_mode = 2
 size_flags_horizontal = 3
 offset_transform_enabled = true
@@ -116,7 +136,8 @@ texture = ExtResource("3_gosks")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="NoteArea" type="HBoxContainer" parent="GameArea" unique_id=2027322811]
+[node name="NoteArea" type="HBoxContainer" parent="c/GameArea" unique_id=2027322811]
+clip_contents = true
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -124,23 +145,23 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="L" type="Control" parent="GameArea/NoteArea" unique_id=150431262]
+[node name="L" type="Control" parent="c/GameArea/NoteArea" unique_id=487991768]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="D" type="Control" parent="GameArea/NoteArea" unique_id=875535977]
+[node name="D" type="Control" parent="c/GameArea/NoteArea" unique_id=875535977]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="U" type="Control" parent="GameArea/NoteArea" unique_id=1095539723]
+[node name="U" type="Control" parent="c/GameArea/NoteArea" unique_id=1095539723]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="R" type="Control" parent="GameArea/NoteArea" unique_id=1924498800]
+[node name="R" type="Control" parent="c/GameArea/NoteArea" unique_id=1924498800]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="HitArea" type="ColorRect" parent="GameArea" unique_id=1485154010]
+[node name="HitArea" type="ColorRect" parent="c/GameArea" unique_id=1485154010]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 1.0
@@ -154,7 +175,7 @@ grow_horizontal = 2
 grow_vertical = 0
 color = Color(1, 1, 1, 0)
 
-[node name="HBoxContainer" type="HBoxContainer" parent="GameArea" unique_id=709647049]
+[node name="HBoxContainer" type="HBoxContainer" parent="c/GameArea" unique_id=709647049]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -167,7 +188,7 @@ offset_bottom = -1.0
 grow_horizontal = 2
 grow_vertical = 0
 
-[node name="TextureRect" type="TextureRect" parent="GameArea/HBoxContainer" unique_id=1968599876]
+[node name="TextureRect" type="TextureRect" parent="c/GameArea/HBoxContainer" unique_id=1968599876]
 custom_minimum_size = Vector2(12, 12)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -175,14 +196,14 @@ size_flags_vertical = 4
 texture = ExtResource("4_vpw5k")
 expand_mode = 1
 
-[node name="MarginContainer" type="MarginContainer" parent="GameArea/HBoxContainer" unique_id=2084378783]
+[node name="MarginContainer" type="MarginContainer" parent="c/GameArea/HBoxContainer" unique_id=2084378783]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/margin_left = 6
 theme_override_constants/margin_top = 12
 theme_override_constants/margin_bottom = 12
 
-[node name="ProgressBar" type="ProgressBar" parent="GameArea/HBoxContainer/MarginContainer" unique_id=830384078]
+[node name="ProgressBar" type="ProgressBar" parent="c/GameArea/HBoxContainer/MarginContainer" unique_id=830384078]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 1
@@ -298,18 +319,30 @@ horizontal_alignment = 1
 wait_time = 0.144
 autostart = true
 
-[node name="Label" type="Label" parent="." unique_id=1908788225]
+[node name="m" type="VBoxContainer" parent="." unique_id=214565152]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -11.5
-offset_right = 20.0
-offset_bottom = 11.5
+offset_left = -108.0
+offset_top = -69.0
+offset_right = 108.0
+offset_bottom = 69.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "300"
+
+[node name="combo" type="Label" parent="m" unique_id=1759741846]
+layout_mode = 2
+text = "151"
+label_settings = SubResource("LabelSettings_w4ej3")
 horizontal_alignment = 1
+
+[node name="judgement" type="TextureRect" parent="m" unique_id=87724468]
+custom_minimum_size = Vector2(0, 19.57)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("10_sydio")
+expand_mode = 1
+stretch_mode = 5

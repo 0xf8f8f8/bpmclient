@@ -2,10 +2,10 @@ extends Control
 var note = preload("res://client/gameElements/note.tscn")
 var dasfgljdshgjkhi =0
 var NOTE_SPEED = 1000
-var hold = preload("res://client/gameElements/receptor_hold.svg")
-var unhold = preload("res://client/gameElements/receptor.svg")
+var hold = preload("res://client/gameElements/defaultSkin/receptor_hold.svg")
+var unhold = preload("res://client/gameElements/defaultSkin/receptor.svg")
 func _ready() -> void:
-	#$Timer.timeout.connect(createNotes)
+	$Timer.timeout.connect(createNotes)
 	pass
 const DIFFS = {
 	350: 25,
@@ -14,58 +14,69 @@ const DIFFS = {
 	100: 75,
 	50: 100,
 }
-
+@onready var DIFFSTexture = {
+	350: preload("res://client/gameElements/judgements/x.svg"),
+	300: preload("res://client/gameElements/judgements/perfect.svg"),
+	200: preload("res://client/gameElements/judgements/great.svg"),
+	100: preload("res://client/gameElements/judgements/good.svg"),
+	50: preload("res://client/gameElements/judgements/bad.svg"),
+}
 func updateRecept(event: InputEvent):
 	if event.is_action_pressed("gameCol0Key"):
-		$GameArea/Receptors/Left.texture = hold
+		$c/GameArea/Receptors/Left.texture = hold
 	if event.is_action_pressed("gameCol1Key"):
-		$GameArea/Receptors/Down.texture = hold
+		$c/GameArea/Receptors/Down.texture = hold
 	if event.is_action_pressed("gameCol2Key"):
-		$GameArea/Receptors/Up.texture = hold
+		$c/GameArea/Receptors/Up.texture = hold
 	if event.is_action_pressed("gameCol3Key"):
-		$GameArea/Receptors/Right.texture = hold
+		$c/GameArea/Receptors/Right.texture = hold
 	if event.is_action_released("gameCol0Key"):
-		$GameArea/Receptors/Left.texture = unhold
+		$c/GameArea/Receptors/Left.texture = unhold
 	if event.is_action_released("gameCol1Key"):
-		$GameArea/Receptors/Down.texture = unhold
+		$c/GameArea/Receptors/Down.texture = unhold
 	if event.is_action_released("gameCol2Key"):
-		$GameArea/Receptors/Up.texture = unhold
+		$c/GameArea/Receptors/Up.texture = unhold
 	if event.is_action_released("gameCol3Key"):
-		$GameArea/Receptors/Right.texture = unhold
+		$c/GameArea/Receptors/Right.texture = unhold
 func _input(event: InputEvent) -> void:
-	updateRecept(event)
-	var columns = {
-		"gameCol0Key": $GameArea/NoteArea/L,
-		"gameCol1Key": $GameArea/NoteArea/D,
-		"gameCol2Key": $GameArea/NoteArea/U,
-		"gameCol3Key": $GameArea/NoteArea/R,
-	}
-	for action in columns:
-		if event.is_action_pressed(action):
-			handle(columns[action])
-			break 
+	if Global.currentScreen == "Game":
+		updateRecept(event)
+		var columns = {
+			"gameCol0Key": $c/GameArea/NoteArea/L,
+			"gameCol1Key": $c/GameArea/NoteArea/D,
+			"gameCol2Key": $c/GameArea/NoteArea/U,
+			"gameCol3Key": $c/GameArea/NoteArea/R,
+		}
+		for action in columns:
+			if event.is_action_pressed(action):
+				handle(columns[action])
+				break 
 func handle(note_column: Node) -> void:
 	if note_column.get_child_count() == 0:
 		return
 	var i = note_column.get_child(0)
-	var hit_y = $GameArea/HitArea.position.y
+	var hit_y = $c/GameArea/HitArea.position.y
 	if i.position.y + i.size.y > hit_y:
 		var distance = abs(i.position.y - hit_y)
 		print(distance, "Note: ", i)
-		var score_text = "para el orto"
+		var score_text = "miss"
 		for score in [350, 300, 200, 100, 50]:
 			if distance <= DIFFS[score]:
-				score_text = str(score)
+				$m/judgement.texture = DIFFSTexture[score]
+				manageCombo("add")
 				break
+		if distance > DIFFS[50]:
+			manageCombo("miss")
 		print(score_text)
-		$Label.text = score_text
 		i.queue_free()
 func _process(delta: float) -> void:
-	nextFrame(delta)
+	if !Global.currentScreen == "gamePause":
+		nextFrame(delta)
 	await get_tree().process_frame
 func newNote(where):
-	var notee = note.instantiate()
-	var inx = $GameArea/NoteArea.get_node(where.get_path()).get_index()
+	var noteIns = note.instantiate()
+	var notee = noteIns.get_node("TextureRect")
+	var inx = $c/GameArea/NoteArea.get_node(where.get_path()).get_index()
 	var rotate = 90 * inx
 	if inx == 1:
 		rotate = 270
@@ -73,22 +84,32 @@ func newNote(where):
 		rotate = 90
 	elif inx == 3:
 		rotate = 180
-	where.add_child(notee)
+	where.add_child(noteIns)
 	notee.pivot_offset = notee.size / 2
 	notee.rotation_degrees = rotate
-	notee.position.y = 0 - notee.size.y
+	noteIns.position.y = 0 - noteIns.size.y
 func nextFrame(delta: float) -> void:
-	for c in $GameArea/NoteArea.get_children():
-		for note in c.get_children():
-			note.position.y += NOTE_SPEED * delta
-			if note.position.y > self.size.y:
-				note.queue_free()
+	for c in $c/GameArea/NoteArea.get_children():
+		for notee in c.get_children():
+			notee.position.y += NOTE_SPEED * delta
+			if notee.position.y > self.size.y:
+				notee.queue_free()
+				manageCombo("miss")
 func createNotes():
 	if dasfgljdshgjkhi == 0:
-		newNote($GameArea/NoteArea/R)
-		newNote($GameArea/NoteArea/U)
+		newNote($c/GameArea/NoteArea/R)
+		newNote($c/GameArea/NoteArea/U)
 		dasfgljdshgjkhi = 1
 	else:
-		newNote($GameArea/NoteArea/D)
-		newNote($GameArea/NoteArea/L)
+		newNote($c/GameArea/NoteArea/D)
+		newNote($c/GameArea/NoteArea/L)
 		dasfgljdshgjkhi = 0
+
+
+func manageCombo(type):
+	match type:
+		"add":
+			Game.gameCombo += 1
+		"miss":
+			Game.gameCombo = 0 
+	$m/combo.text = str(Game.gameCombo)
