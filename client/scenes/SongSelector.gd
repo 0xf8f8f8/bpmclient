@@ -11,6 +11,7 @@ var typeOfAnim = 1
 var diffSelected = 1
 signal createDiffsEnd
 signal changeSelection
+signal selectionEnded
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Global.enterSongSelection.connect(updateSelection.bind(true))
@@ -41,7 +42,7 @@ func _input(event: InputEvent) -> void:
 					diffSelected = $DiffContainer.get_child_count() 
 			updateSelection()
 			AudioManager.fxPlaySlide.emit()
-		if event.is_action_pressed("ui_down"):
+		elif event.is_action_pressed("ui_down"):
 			if !isInDiffSel:
 				if !Global.songSelected >= $SongContainer.get_child_count():
 					Global.songSelected += 1
@@ -54,14 +55,14 @@ func _input(event: InputEvent) -> void:
 					diffSelected = 1
 			updateSelection()
 			AudioManager.fxPlaySlide.emit()
-		if event.is_action_pressed("ui_accept"):
+		elif event.is_action_pressed("ui_accept"):
 			if !isInDiffSel:
 				isInDiffSel = true
 				createDiffs()
 				showDiffs()
 				updateSelection()
 			else:
-				pass
+				selectionEnded.emit()
 		if event.is_action_pressed("ui_cancel"):
 			if !isInDiffSel:
 				Global.exitSongSelection.emit()
@@ -90,7 +91,6 @@ func updateSelection(fixWindow:=false) -> void:
 	var target_y = viewport_center_y - child_center_y
 	var target_x = get_viewport_rect().size.x - container.size.x + (39.5 * selection)
 	var target_pos := Vector2(target_x, target_y)
-	print(target_pos)
 	SelectionTween = create_tween().set_trans(Tween.TRANS_QUART).set_ease(Tween.EASE_OUT).set_parallel()
 	SelectionTween.tween_property(container, "position", target_pos, 0.6)
 	for child in container.get_children():
@@ -149,7 +149,8 @@ func createSongs():
 				SongTitle = metadataFile.get_value("Information", "songName")
 				SongMapper = metadataFile.get_value("Information", "songMapper")
 				SongArtist = metadataFile.get_value("Information", "songArtist")
-				songBg = metadataFile.get_value("Scene", "songBgFileLocation")
+			if metadataFile.has_section("Scene"):
+				songBg = metadataFile.get_value("Scene", "songBgFilename")
 			else:
 				pass
 		var newSel = selectionPanelSong.instantiate()
@@ -159,8 +160,8 @@ func createSongs():
 		newSel.artist = SongArtist
 		newSel.mapper = SongMapper
 		newSel.path = currentSongFullDir
-		if FileAccess.file_exists(currentSongFullDir + "/bg.png"):
-			var image = Image.load_from_file(currentSongFullDir + "/bg.png")
+		if FileAccess.file_exists(currentSongFullDir + "/" + songBg):
+			var image = Image.load_from_file(currentSongFullDir + "/" + songBg)
 			var texture = ImageTexture.create_from_image(image)
 			newSel.get_node("bg").texture = texture
 		$SongContainer.add_child(newSel)
@@ -170,7 +171,6 @@ func createDiffs():
 	var DiffTitle
 	var DiffMapper
 	var diffBg
-	print(currentSelection.path)
 	for i in $DiffContainer.get_children():
 		i.free()
 
@@ -180,16 +180,15 @@ func createDiffs():
 			var diffPath = str(currentSelection.path).path_join(dir)
 			var metadataFile = ConfigFile.new()
 			metadataFile.load(diffPath + "/metadata.cfg")
-			print(diffPath + "/metadata.cfg")
 			if metadataFile.has_section("Information"):
 				DiffTitle = metadataFile.get_value("Information", "diffName")
 				DiffMapper = metadataFile.get_value("Information", "diffMapper")
 				diffBg = metadataFile.get_value("Scene", "diffBgFileLocation")
 				var newSel = selectionPanelDiff.instantiate()
-				var fileBg = FileAccess.open(diffPath + diffBg, FileAccess.READ)
-				var tex = Image.load_from_file(fileBg)
+				#var fileBg = FileAccess.open(str(diffPath).path_join(diffBg), FileAccess.READ)
+				#var tex = Image.load_from_file(str(diffPath).path_join(diffBg))
 				newSel.get_node("MarginContainer").get_node("titleDiff").text = DiffTitle
-				newSel.get_node("bg").texture = tex
+				#newSel.get_node("bg").texture = tex
 				$DiffContainer.add_child(newSel)
 			else:
 				pass

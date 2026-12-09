@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://bl34p03pc4qll"]
 
 [ext_resource type="Script" uid="uid://creqqg81ep6m6" path="res://client/scenes/SongSelector.gd" id="1_apb23"]
-[ext_resource type="FontFile" uid="uid://cykramupxdj3r" path="res://client/fonts/WenYuanRoundedSC-Regular.otf" id="1_arjq0"]
 [ext_resource type="StyleBox" uid="uid://cqy8b5sgctmm3" path="res://client/styles/songSelection/selectionSelected.tres" id="2_4m0le"]
 [ext_resource type="StyleBox" uid="uid://dogrqcengwnd6" path="res://client/styles/songSelection/selectionUnselected.tres" id="3_tnrin"]
 [ext_resource type="Shader" uid="uid://dpm77u3waiilr" path="res://client/fx/new_shader.gdshader" id="3_udbmo"]
+[ext_resource type="FontFile" uid="uid://b64yiyvqoxqap" path="res://client/fonts/SpaceGrotesk-Light.ttf" id="4_l60u0"]
 [ext_resource type="Texture2D" uid="uid://c2l3od0yh6alw" path="res://client/icons/play.svg" id="6_udbmo"]
 [ext_resource type="FontFile" uid="uid://bws7hud6xpti2" path="res://client/fonts/SpaceGrotesk-Regular.ttf" id="7_j0jol"]
 [ext_resource type="Texture2D" uid="uid://g7t428mfoh0c" path="res://client/fx/glow.png" id="8_pvs2p"]
@@ -114,47 +114,48 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 2
 
 [node name="Button" type="Button" parent="BottomPanel/HBoxContainer" unique_id=1587030637]
 modulate = Color(0.3882353, 1, 0.105882354, 1)
 layout_mode = 2
-theme_override_fonts/font = ExtResource("1_arjq0")
+theme_override_fonts/font = ExtResource("4_l60u0")
 theme_override_styles/normal = ExtResource("2_4m0le")
 theme_override_styles/pressed = ExtResource("3_tnrin")
 theme_override_styles/hover = ExtResource("3_tnrin")
 theme_override_styles/disabled = ExtResource("3_tnrin")
 theme_override_styles/focus = ExtResource("3_tnrin")
-text = "地图信息"
+text = "Information"
 
 [node name="Button2" type="Button" parent="BottomPanel/HBoxContainer" unique_id=743203436]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("1_arjq0")
+theme_override_fonts/font = ExtResource("4_l60u0")
 theme_override_styles/normal = ExtResource("3_tnrin")
 theme_override_styles/pressed = ExtResource("3_tnrin")
 theme_override_styles/hover = ExtResource("3_tnrin")
 theme_override_styles/disabled = ExtResource("3_tnrin")
 theme_override_styles/focus = ExtResource("3_tnrin")
-text = "统计"
+text = "Statistics"
 
 [node name="Button3" type="Button" parent="BottomPanel/HBoxContainer" unique_id=111074603]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("1_arjq0")
+theme_override_fonts/font = ExtResource("4_l60u0")
 theme_override_styles/normal = ExtResource("3_tnrin")
 theme_override_styles/pressed = ExtResource("3_tnrin")
 theme_override_styles/hover = ExtResource("3_tnrin")
 theme_override_styles/disabled = ExtResource("3_tnrin")
 theme_override_styles/focus = ExtResource("3_tnrin")
-text = "排行榜"
+text = "Leaderboard"
 
 [node name="Button4" type="Button" parent="BottomPanel/HBoxContainer" unique_id=530238682]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("1_arjq0")
+theme_override_fonts/font = ExtResource("4_l60u0")
 theme_override_styles/normal = ExtResource("3_tnrin")
 theme_override_styles/pressed = ExtResource("3_tnrin")
 theme_override_styles/hover = ExtResource("3_tnrin")
 theme_override_styles/disabled = ExtResource("3_tnrin")
 theme_override_styles/focus = ExtResource("3_tnrin")
-text = "选项"
+text = "Options"
 
 [node name="Panel" type="Panel" parent="BottomPanel" unique_id=824240865]
 material = SubResource("ShaderMaterial_l60u0")
@@ -200,6 +201,7 @@ text = "PLAY"
 label_settings = SubResource("LabelSettings_kcpiw")
 
 [node name="glow" type="TextureRect" parent="BottomPanel/Panel" unique_id=1944522565]
+visible = false
 modulate = Color(0.38857287, 1, 0.106126174, 0.2)
 show_behind_parent = true
 layout_mode = 0

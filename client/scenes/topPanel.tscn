@@ -17,6 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://ruxtxynn5km0" path="res://client/icons/windowControlMaximize.svg" id="14_nnx3l"]
 [ext_resource type="Texture2D" uid="uid://dr51nrtmygcwc" path="res://client/icons/windowControlsClose.svg" id="15_sspej"]
 [ext_resource type="Script" uid="uid://be2guvi3iybas" path="res://client/scenes/topPanel.gd" id="16_nnx3l"]
+[ext_resource type="Texture2D" uid="uid://yq4ieyp2e7c4" path="res://client/icons/kps.svg" id="18_hspdk"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_6pcne"]
 shader = ExtResource("1_jtfa2")
@@ -29,6 +30,9 @@ shader_parameter/invert_gradient = true
 shader_parameter/tint_color = Color(0.05882353, 0.05882353, 0.05882353, 0)
 shader_parameter/tint_gradient_boost = 0.6850000325375
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hspdk"]
+bg_color = Color(0.023529412, 0.023529412, 0.023529412, 0.83137256)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ekxll"]
 bg_color = Color(1, 1, 1, 1)
 corner_radius_top_left = 6
@@ -40,12 +44,19 @@ corner_radius_bottom_left = 6
 color = Color(1, 1, 1, 0.33100003)
 vertical = true
 
-[node name="TopPanel" type="Panel" unique_id=1017119719]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w4ej3"]
+bg_color = Color(0.3882353, 1, 0.105882354, 1)
+skew = Vector2(0.39, 0)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w4ej3"]
+
+[node name="TopPanel" type="Panel" unique_id=1017119719 groups=["FadeBlur"]]
 material = SubResource("ShaderMaterial_6pcne")
 anchors_preset = 10
 anchor_right = 1.0
 offset_bottom = 114.0
 grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hspdk")
 script = ExtResource("16_nnx3l")
 metadata/_edit_horizontal_guides_ = [16.0]
 
@@ -53,7 +64,7 @@ metadata/_edit_horizontal_guides_ = [16.0]
 layout_mode = 1
 offset_left = 24.0
 offset_top = 16.0
-offset_right = 89.799995
+offset_right = 90.0
 offset_bottom = 44.0
 texture = ExtResource("2_088u7")
 expand_mode = 1
@@ -411,3 +422,50 @@ offset_right = -455.0
 offset_bottom = 63.0
 grow_horizontal = 2
 focus_mode = 0
+
+[node name="Control" type="Control" parent="." unique_id=1125342226]
+anchors_preset = 0
+offset_right = 117.0
+offset_bottom = 59.0
+
+[node name="ColorRect" type="Panel" parent="Control" unique_id=950719189]
+clip_children = 2
+layout_mode = 0
+offset_left = 91.0
+offset_top = 18.0
+offset_right = 91.0
+offset_bottom = 43.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_w4ej3")
+
+[node name="TextureRect" type="TextureRect" parent="Control/ColorRect" unique_id=1579611395]
+visible = false
+modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -21.695328
+offset_top = -4.847664
+offset_right = -12.0
+offset_bottom = 4.847664
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("18_hspdk")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="hitbox" type="Button" parent="Control/ColorRect" unique_id=1104943830]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_w4ej3")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w4ej3")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_w4ej3")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_w4ej3")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_w4ej3")

@@ -6,15 +6,20 @@ var muted = false
 var befMuteVol = 100
 signal volumeChange
 func _ready() -> void:
+	#AudioManager.channelVolChange.connect(showVolumeMeter)
 	$Volume.offset_transform_position.x = 500
 	$Volume.scale =  Vector2(0.9,0.9)
 	$Volume/Timer.timeout.connect(hideVolumeMeter)
+	AudioManager.channelVolChange.connect(refresh)
+	
 # Called when the node enters the scene tree for the first time.
 func _input(event: InputEvent) -> void:
 	if event.is_action_released("volumeSpecificUnhold"):
 		if $Volume.visible and !muted:
 			showVolumeMeter(false, false)
+		volumeChange.emit()
 	if event.is_action_pressed("volumeUp"):
+		if volumeLevel != AudioManager.generalVolume: volumeLevel = AudioManager.generalVolume
 		if muted:
 			muted = false
 			volumeLevel = befMuteVol
@@ -32,7 +37,9 @@ func _input(event: InputEvent) -> void:
 				volumeLevel += 1
 			else:
 				volumeLevel = 100
+		volumeChange.emit()
 	elif event.is_action_pressed("volumeDown"):
+		if volumeLevel != AudioManager.generalVolume: volumeLevel = AudioManager.generalVolume
 		if muted:
 			muted = false
 			volumeLevel = befMuteVol
@@ -50,8 +57,8 @@ func _input(event: InputEvent) -> void:
 				volumeLevel -= 1
 			else:
 				volumeLevel = 0
+		volumeChange.emit()
 	elif event.is_action_pressed("volumeMute"):
-		print("Muted!")
 		showVolumeMeter(false, true)
 		$Volume/Timer.stop()
 		$Volume/Timer.start()
@@ -64,14 +71,13 @@ func _input(event: InputEvent) -> void:
 			muted = false
 			volumeLevel = befMuteVol
 			showVolumeMeter(false, false)
-			
+		volumeChange.emit()
 	if tween:
 		tween.kill()
 	tween = self.create_tween().set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUINT).set_parallel()
 	tween.tween_property($Volume/Progress, "material:shader_parameter/progress", float(volumeLevel) / 100.0, 0.3)
 	if !muted:
 		tween.tween_property($Volume/VBoxContainer/VolumeLevel, "text", str(volumeLevel) + "%", 0.2)
-	volumeChange.emit()
 	
 func hideVolumeMeter():
 	if !Input.is_key_pressed(KEY_ALT):
@@ -124,3 +130,8 @@ func showVolumeMeter(isSpecific:= false, showMuted:= false):
 		tweenHide.tween_property($Volume/VBoxContainer, "scale", Vector2(1,1), 0.3)
 		tweenHide.tween_property($Volume/VBoxContainer, "modulate:a", 1, 0.3)
 		tweenHide.tween_property($Volume/SpecificGlow, "modulate:a", 1.0, 0.3)
+
+func refresh():
+	if volumeLevel != AudioManager.generalVolume: volumeLevel = AudioManager.generalVolume
+	$Volume/Progress.material.set_shader_parameter("progress", float(volumeLevel))
+	$Volume/VBoxContainer/VolumeLevel.text = str(volumeLevel) + "%"

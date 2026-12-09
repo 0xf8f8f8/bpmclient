@@ -23,21 +23,26 @@ buses/default_bus_layout="uid://bvn1txnheot8k"
 
 Global="*uid://cxa26amgr5tee"
 AudioManager="*uid://deyekjklsk6y7"
+Game="*uid://c6w0p1pmj0xob"
 
 [display]
 
 window/size/viewport_width=1280
 window/size/viewport_height=720
-window/size/mode=3
 window/size/borderless=true
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/vsync/vsync_mode=0
 mouse_cursor/custom_image="uid://bffohsal8d3gm"
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/SmoothScroll/plugin.cfg")
+
 [global_group]
 
 Blur="Elements with blur"
+FadeBlur="blurfade"
 
 [input]
 

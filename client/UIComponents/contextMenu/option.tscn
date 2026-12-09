@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dm2tg3uwtvp87"]
+
+[ext_resource type="FontFile" uid="uid://bws7hud6xpti2" path="res://client/fonts/SpaceGrotesk-Regular.ttf" id="1_6usvr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c5jo0"]
+
+[node name="Button" type="Button" unique_id=1178293897]
+custom_minimum_size = Vector2(0, 30)
+focus_mode = 0
+mouse_filter = 1
+theme_override_fonts/font = ExtResource("1_6usvr")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c5jo0")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_c5jo0")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_c5jo0")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_c5jo0")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c5jo0")
+text = "English"
+alignment = 0
+metadata/_smooth_scroll_default_mouse_filter_set = true
