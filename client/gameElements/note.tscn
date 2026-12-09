@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://0yoytljcdbgx"]
 
-[ext_resource type="Texture2D" uid="uid://c55gguijgfcwb" path="res://client/gameElements/note.svg" id="1_10u64"]
+[ext_resource type="Texture2D" uid="uid://c55gguijgfcwb" path="res://client/gameElements/defaultSkin/note.svg" id="1_10u64"]
+[ext_resource type="Script" uid="uid://dk1o8et2m0ke1" path="res://client/gameElements/note.gd" id="1_g1kqn"]
 
 [node name="Note" type="Control" unique_id=1681155271]
 layout_mode = 3
@@ -12,6 +13,7 @@ offset_right = 52.0
 offset_bottom = 96.0
 grow_horizontal = 2
 offset_transform_enabled = true
+script = ExtResource("1_g1kqn")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1963617483]
 layout_mode = 1
@@ -21,5 +23,5 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_10u64")
-expand_mode = 1
+expand_mode = 4
 stretch_mode = 5
