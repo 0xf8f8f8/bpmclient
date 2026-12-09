@@ -14,3 +14,7 @@ Follow the next step by step:
   2. Open the **project.godot file** with Godot Engine
   3. Go to the Menu bar > Project > Export...
   4. Select your platform to export and press "Export Project..."
+
+## Credits
+- Blur shader by LeChatonMortel: https://godotshaders.com/shader/simple-blur-godot-4-1/
+- SmoothScroll by SpyrexDE: https://github.com/SpyrexDE/SmoothScroll
